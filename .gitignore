@@ -17,3 +17,6 @@ __pycache__/
 # OS
 .DS_Store
 Thumbs.dbs
+
+# Generated model artifacts (train locally)
+models/*.joblib

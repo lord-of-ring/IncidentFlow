@@ -1,0 +1,491 @@
+regime,dataset,case_id,expected,predicted,description
+random,holdout,HOLD003,Access,Security,The password recovery page rejects my recovery answers. Can the help desk start a password reset for my work account?
+random,holdout,HOLD006,Access,Network,Could you remove my temporary administrator rights? The maintenance task is finished and my account should return to its standard permissions.
+random,holdout,HOLD008,Access,Email,"My hardware security key is registered, but the account portal keeps asking me to enroll a second factor again. I cannot complete the authentication setup."
+random,holdout,HOLD009,Access,Security,I entered my passwrod too many times at the kiosk and my employee account is now loked. Please unlock it.
+random,holdout,HOLD012,Collaboration,Security,Messages I send in the project chat stay on a spinning circle. Other people can post in the same conversation and my browser loads normally.
+random,holdout,HOLD019,Collaboration,Access,The whitebaord in our online workshop keeps deleting new sticky notes when another participant moves an item. Can you check the shared board?
+random,holdout,HOLD020,Collaboration,Email,"I get no desktop notifcations for direct chat messages, even though chat alerts are enabled. Mentions in group channels still notify me."
+random,holdout,HOLD024,Email,Security,Every PDF I attach to an email arrives as a zero-byte file. The original files open correctly before I attach them.
+random,holdout,HOLD029,Email,Collaboration,The mail client creates a second copy of every sent mesage in Sent Items. The recpient receives only one copy.
+random,holdout,HOLD030,Email,Printing,"My mailbox rules have stopped moving newsletters to the reading folder. Running the rule manualy works, but new incoming mail stays in the inobx."
+random,holdout,HOLD034,Hardware,Collaboration,The laptop fan makes a grinding noise even before the operating system starts. The sound is coming from the left vent.
+random,holdout,HOLD035,Hardware,Printing,The external backup drive clicks repeatedly and never spins up fully when powered. Please arrange a hardware inspection.
+random,holdout,HOLD037,Hardware,Printing,The wired mouse has a broken left button that stays pressed down. Another mouse works correctly in the same USB port.
+random,holdout,HOLD038,Hardware,Software,The battery no longer holds a charge: the laptop switches off immediately when its power adapter is unplugged.
+random,holdout,HOLD039,Hardware,Network,"The hinge on my laptpo is coming away from the lid, and I can see the screw mount lifting. Please arrange a repair."
+random,holdout,HOLD040,Hardware,Email,My USB barcode scannner has a snapped trigger. It powers on but the broken plastic button cannot be pressed.
+random,holdout,HOLD043,Network,Email,New devices on the staff wireless network never receive a DHCP lease. Devices that already have a lease are still online.
+random,holdout,HOLD059,Printing,Email,The office pritner keeps asking for legal paper when I send an A4 document. The document and tray are both set to A4.
+random,holdout,HOLD061,Security,Access,I received a message directing me to a lookalike sign-in page to prevent account closure. I did not enter anything; please review it as a suspected phishing attempt.
+random,holdout,HOLD063,Security,Printing,A folder on my workstation now contains ransom notes and several documents have unfamiliar encrypted extensions. I am reporting a possible ransomware incident.
+random,holdout,HOLD065,Security,Printing,A browser extension I never installed is reading the contents of every page and inserting advertisements. Please investigate it as potentially unwanted software.
+random,holdout,HOLD066,Security,Email,I found an unknown forwarding rule in my mailbox that sends all messages to an outside address. I did not create this rule and suspect unauthorized access.
+random,holdout,HOLD069,Security,Hardware,My browser opened a fake virus warning demanding a payment and a support call. I suspect a malicous redirect and have not followed the instrucions.
+random,holdout,HOLD072,Software,Network,Please install the approved statistical analysis package on my workstation. It is missing from the current software catalog.
+random,holdout,HOLD076,Software,Collaboration,The database client cannot start because it says a required runtime library is missing. This began after the client was upgraded.
+random,holdout,HOLD078,Software,Access,The approved archive utility rejects every ZIP file as an unsupported format. Those archives open successfully with the operating system's built-in extractor.
+random,holdout,HOLD079,Software,Collaboration,The desktop timer app resets my saved preferences each time it restarts. Could you fix the applicaton so its settings are retained?
+grouped,internal,RAW:5,Network,Access,"Since this morning, No access to the corporate network after reconnecting the cable. Reboot did not help"
+grouped,internal,RAW:25,Network,Access,User reports that Wi-Fi connects but there is no access to company resources
+grouped,internal,RAW:29,Email,Printing,"Since this morning, Attachments cannot be opened from received email. The issue started today"
+grouped,internal,RAW:31,Email,Printing,Issue: Attachments cannot be opened from received email. Other users seem unaffected
+grouped,internal,RAW:46,Network,Access,"On the company laptop, No access to the corporate network after reconnecting the cable. Reboot did not help"
+grouped,internal,RAW:84,Network,Access,"After reboot, No access to the corporate network after reconnecting the cable. Please investigate"
+grouped,internal,RAW:109,Email,Software,"After the latest update, Cannot send messages to external recipients. Please investigate"
+grouped,internal,RAW:117,Network,Access,"After the latest update, Wi-Fi connects but there is no access to company resources. Tried reconnecting but the problem remains"
+grouped,internal,RAW:132,Security,Software,"After the latest update, Endpoint security agent reported malware activity. Other users seem unaffected Error appears intermittently."
+grouped,internal,RAW:134,Hardware,Software,"After reboot, Workstation makes unusual noise and becomes very hot. The issue started today Error appears intermittently."
+grouped,internal,RAW:149,Security,Software,User reports that Endpoint security agent reported malware activity. It worked yesterday
+grouped,internal,RAW:156,Software,Access,Desktop application closes when opening a report. This blocks normal work
+grouped,internal,RAW:182,Email,Access,"After reboot, Cannot send messages to external recipients. This blocks normal work"
+grouped,internal,RAW:196,Hardware,Software,"After reboot, External monitor shows no signal after reconnecting. Other users seem unaffected"
+grouped,internal,RAW:225,Software,Access,Desktop application closes when opening a report. Reboot did not help
+grouped,internal,RAW:230,Email,Printing,Issue: Attachments cannot be opened from received email. Tried reconnecting but the problem remains
+grouped,internal,RAW:235,Access,Security,Please help: Account is locked after several login attempts. The issue started today
+grouped,internal,RAW:240,Network,Access,User reports that No access to the corporate network after reconnecting the cable. Tried reconnecting but the problem remains
+grouped,internal,RAW:255,Security,Hardware,Endpoint security agent reported malware activity. This blocks normal work
+grouped,internal,RAW:262,Security,Hardware,Endpoint security agent reported malware activity. It worked yesterday
+grouped,internal,RAW:279,Collaboration,Hardware,"On the company laptop, Screen sharing does not start in the meeting. This blocks normal work"
+grouped,internal,RAW:292,Security,Hardware,Please help: Endpoint security agent reported malware activity. The issue started today
+grouped,internal,RAW:312,Access,Security,Account is locked after several login attempts
+grouped,internal,RAW:315,Security,Printing,User reports that Endpoint security agent reported malware activity. This blocks normal work
+grouped,internal,RAW:316,Network,Access,"Since this morning, No access to the corporate network after reconnecting the cable. Please investigate"
+grouped,internal,RAW:337,Network,Access,User reports that No access to the corporate network after reconnecting the cable. Other users seem unaffected
+grouped,internal,RAW:343,Email,Access,"Since this morning, Cannot send messages to external recipients. This blocks normal work"
+grouped,internal,RAW:350,Printing,VPN,"After the latest update, Network printer disappeared after Windows update. Please investigate"
+grouped,internal,RAW:353,Email,Security,"On the company laptop, Attachments cannot be opened from received email. Please investigate No recent hardware changes were made."
+grouped,internal,RAW:360,Network,Access,"Since this morning, Wi-Fi connects but there is no access to company resources. Other users seem unaffected"
+grouped,internal,RAW:366,Access,Security,"On the company laptop, Account is locked after several login attempts. This blocks normal work"
+grouped,internal,RAW:368,Security,Software,"After the latest update, Endpoint security agent reported malware activity. Please investigate"
+grouped,internal,RAW:369,Hardware,Network,Workstation makes unusual noise and becomes very hot
+grouped,internal,RAW:372,Email,Access,Issue: Cannot send messages to external recipients
+grouped,internal,RAW:383,Access,Security,User reports that Account is locked after several login attempts
+grouped,internal,RAW:400,Hardware,Software,"After the latest update, External monitor shows no signal after reconnecting. Other users seem unaffected"
+grouped,internal,RAW:414,Network,Access,"After reboot, Wi-Fi connects but there is no access to company resources Error appears intermittently."
+grouped,internal,RAW:429,Email,Access,User reports that Cannot send messages to external recipients. Please investigate Issue affects only one device.
+grouped,internal,RAW:430,Network,Access,"On the company laptop, No access to the corporate network after reconnecting the cable. It worked yesterday User is working remotely."
+grouped,internal,RAW:432,Security,Software,"After reboot, Endpoint security agent reported malware activity. Reboot did not help"
+grouped,internal,RAW:451,Security,Hardware,Issue: Endpoint security agent reported malware activity
+grouped,internal,RAW:466,Email,Access,User reports that Cannot send messages to external recipients. Please investigate
+grouped,internal,RAW:471,Security,Hardware,Please help: Endpoint security agent reported malware activity. Reboot did not help Problem occurs both before and after reboot.
+grouped,internal,RAW:483,Email,Printing,Attachments cannot be opened from received email. The issue started today Issue affects only one device.
+grouped,internal,RAW:496,Hardware,Printing,"After reboot, Workstation makes unusual noise and becomes very hot. Reboot did not help"
+grouped,internal,RAW:507,Network,Access,"After reboot, Wi-Fi connects but there is no access to company resources. The issue started today User is working remotely."
+grouped,internal,RAW:555,Email,Printing,"After reboot, Attachments cannot be opened from received email. Reboot did not help"
+grouped,internal,RAW:558,Access,Security,"After reboot, Account is locked after several login attempts"
+grouped,internal,RAW:562,Email,Security,Issue: Attachments cannot be opened from received email. It worked yesterday
+grouped,internal,RAW:567,Hardware,Network,Please help: Workstation makes unusual noise and becomes very hot. Please investigate
+grouped,internal,RAW:573,Access,Security,"On the company laptop, Account is locked after several login attempts. Reboot did not help"
+grouped,internal,RAW:574,Software,Access,Please help: Desktop application closes when opening a report. Reboot did not help
+grouped,internal,RAW:592,Security,Hardware,"On the company laptop, Endpoint security agent reported malware activity. Other users seem unaffected No recent hardware changes were made."
+grouped,internal,RAW:596,Hardware,Printing,"Since this morning, Workstation makes unusual noise and becomes very hot. Other users seem unaffected"
+grouped,internal,RAW:604,Security,Hardware,Please help: Endpoint security agent reported malware activity. It worked yesterday No recent hardware changes were made.
+grouped,internal,RAW:606,Email,Access,Cannot send messages to external recipients. Tried reconnecting but the problem remains
+grouped,internal,RAW:615,Access,Security,"After the latest update, Account is locked after several login attempts. The issue started today No recent hardware changes were made."
+grouped,internal,RAW:618,Network,Access,Issue: No access to the corporate network after reconnecting the cable. Reboot did not help
+grouped,internal,RAW:635,Access,Security,Issue: Account is locked after several login attempts. The issue started today
+grouped,internal,RAW:636,Email,Security,"After reboot, Attachments cannot be opened from received email. Other users seem unaffected"
+grouped,internal,RAW:667,Email,Access,Please help: Cannot send messages to external recipients. Tried reconnecting but the problem remains
+grouped,internal,RAW:677,Network,Access,Please help: Wi-Fi connects but there is no access to company resources. Tried reconnecting but the problem remains
+grouped,internal,RAW:678,Security,Hardware,Please help: Endpoint security agent reported malware activity. The issue started today Problem occurs both before and after reboot.
+grouped,internal,RAW:692,Email,Security,"On the company laptop, Attachments cannot be opened from received email. This blocks normal work User is working remotely."
+grouped,internal,RAW:696,Collaboration,Hardware,"On the company laptop, Screen sharing does not start in the meeting. It worked yesterday"
+grouped,internal,RAW:697,Network,Access,"After reboot, No access to the corporate network after reconnecting the cable. Please investigate Problem occurs both before and after reboot."
+grouped,internal,RAW:734,Email,Software,"After the latest update, Cannot send messages to external recipients. Tried reconnecting but the problem remains"
+grouped,internal,RAW:737,Security,Hardware,Please help: Endpoint security agent reported malware activity
+grouped,internal,RAW:748,Network,Access,Issue: Wi-Fi connects but there is no access to company resources. It worked yesterday
+grouped,internal,RAW:758,Network,Access,"On the company laptop, Wi-Fi connects but there is no access to company resources. Reboot did not help"
+grouped,internal,RAW:759,Access,Security,Issue: Account is locked after several login attempts. This blocks normal work User is working remotely.
+grouped,internal,RAW:765,Security,Printing,"Since this morning, Endpoint security agent reported malware activity. This blocks normal work"
+grouped,internal,RAW:766,Printing,VPN,"On the company laptop, Network printer disappeared after Windows update. This blocks normal work"
+grouped,internal,RAW:801,Access,Security,User reports that Account is locked after several login attempts. Reboot did not help Issue affects only one device.
+grouped,internal,RAW:820,Printing,VPN,"After reboot, Network printer disappeared after Windows update"
+grouped,internal,RAW:838,Hardware,Software,"After the latest update, Workstation makes unusual noise and becomes very hot. Tried reconnecting but the problem remains"
+grouped,internal,RAW:857,Email,Printing,Issue: Attachments cannot be opened from received email. It worked yesterday No recent hardware changes were made.
+grouped,internal,RAW:873,Security,Hardware,Please help: Endpoint security agent reported malware activity. Other users seem unaffected
+grouped,internal,RAW:875,Printing,VPN,User reports that Network printer disappeared after Windows update. It worked yesterday Issue affects only one device.
+grouped,internal,RAW:876,Security,Software,"After reboot, Endpoint security agent reported malware activity. Tried reconnecting but the problem remains"
+grouped,internal,RAW:886,Access,Security,"Since this morning, Account is locked after several login attempts. Reboot did not help"
+grouped,internal,RAW:898,Security,Hardware,Issue: Endpoint security agent reported malware activity. It worked yesterday
+grouped,internal,RAW:915,Network,Access,"After reboot, Wi-Fi connects but there is no access to company resources. Reboot did not help Issue affects only one device."
+grouped,internal,RAW:918,Network,Access,No access to the corporate network after reconnecting the cable. It worked yesterday Problem occurs both before and after reboot.
+grouped,internal,RAW:947,Network,Access,Please help: No access to the corporate network after reconnecting the cable
+grouped,internal,RAW:953,Network,Access,Issue: No access to the corporate network after reconnecting the cable. Please investigate
+grouped,internal,RAW:960,Network,Access,Issue: No access to the corporate network after reconnecting the cable. Reboot did not help User is working remotely.
+grouped,internal,RAW:980,Access,Security,Account is locked after several login attempts. This blocks normal work
+grouped,internal,RAW:999,Access,Security,"On the company laptop, Account is locked after several login attempts"
+grouped,internal,RAW:1003,Access,Security,"After the latest update, Account is locked after several login attempts. Tried reconnecting but the problem remains"
+grouped,internal,RAW:1006,Network,Access,No access to the corporate network after reconnecting the cable. Tried reconnecting but the problem remains
+grouped,internal,RAW:1010,VPN,Hardware,"After reboot, VPN disconnects several minutes after login. This blocks normal work No recent hardware changes were made."
+grouped,internal,RAW:1014,Security,Software,"After reboot, Endpoint security agent reported malware activity. This blocks normal work"
+grouped,internal,RAW:1029,Security,Software,"After reboot, Endpoint security agent reported malware activity. Please investigate"
+grouped,internal,RAW:1033,Printing,VPN,Please help: Network printer disappeared after Windows update. This blocks normal work
+grouped,internal,RAW:1047,Access,Security,Issue: Account is locked after several login attempts. This blocks normal work
+grouped,internal,RAW:1058,Network,Access,"Since this morning, Wi-Fi connects but there is no access to company resources. This blocks normal work No recent hardware changes were made."
+grouped,internal,RAW:1064,Network,Access,"After the latest update, Wi-Fi connects but there is no access to company resources. This blocks normal work User is working remotely."
+grouped,internal,RAW:1069,Network,Access,"After the latest update, No access to the corporate network after reconnecting the cable. This blocks normal work"
+grouped,internal,RAW:1091,Network,Access,Wi-Fi connects but there is no access to company resources. This blocks normal work
+grouped,internal,RAW:1096,Hardware,Printing,Issue: Workstation makes unusual noise and becomes very hot. Reboot did not help
+grouped,internal,RAW:1112,Network,Access,"After the latest update, No access to the corporate network after reconnecting the cable"
+grouped,internal,RAW:1135,Email,Security,Issue: Attachments cannot be opened from received email. Please investigate
+grouped,internal,RAW:1137,Email,Access,Issue: Cannot send messages to external recipients. Tried reconnecting but the problem remains
+grouped,internal,RAW:1142,Hardware,Software,"After the latest update, External monitor shows no signal after reconnecting. Please investigate"
+grouped,internal,RAW:1148,Network,Access,No access to the corporate network after reconnecting the cable. Please investigate
+grouped,internal,RAW:1163,Network,Access,"After reboot, No access to the corporate network after reconnecting the cable. It worked yesterday"
+grouped,internal,RAW:1179,Printing,VPN,"After reboot, Network printer disappeared after Windows update. The issue started today No recent hardware changes were made."
+grouped,internal,RAW:1183,Access,Security,Issue: Account is locked after several login attempts. Other users seem unaffected Issue affects only one device.
+grouped,internal,RAW:1184,Printing,VPN,User reports that Network printer disappeared after Windows update
+grouped,internal,RAW:1208,Printing,VPN,"Since this morning, Network printer disappeared after Windows update. This blocks normal work"
+grouped,internal,RAW:1213,Email,Access,"After reboot, Cannot send messages to external recipients"
+grouped,internal,RAW:1216,Email,Access,Issue: Cannot send messages to external recipients. This blocks normal work
+grouped,internal,RAW:1228,Printing,VPN,"On the company laptop, Network printer disappeared after Windows update User is working remotely."
+grouped,internal,RAW:1235,Printing,VPN,User reports that Network printer disappeared after Windows update. Tried reconnecting but the problem remains
+grouped,internal,RAW:1242,Security,Software,"After the latest update, Endpoint security agent reported malware activity. It worked yesterday"
+grouped,internal,RAW:1246,Printing,VPN,User reports that Network printer disappeared after Windows update. Please investigate
+grouped,internal,RAW:1260,Printing,VPN,Issue: Network printer disappeared after Windows update. Other users seem unaffected
+grouped,internal,RAW:1262,Network,Access,Issue: No access to the corporate network after reconnecting the cable. It worked yesterday
+grouped,internal,RAW:1276,Printing,VPN,"Since this morning, Network printer disappeared after Windows update. Tried reconnecting but the problem remains Error appears intermittently."
+grouped,internal,RAW:1279,Access,Security,"After reboot, Account is locked after several login attempts. This blocks normal work"
+grouped,internal,RAW:1291,Access,Security,User reports that Account is locked after several login attempts. It worked yesterday No recent hardware changes were made.
+grouped,internal,RAW:1293,Security,Software,"After the latest update, Endpoint security agent reported malware activity. Reboot did not help"
+grouped,internal,RAW:1321,Security,Hardware,Endpoint security agent reported malware activity. Reboot did not help
+grouped,internal,RAW:1338,Hardware,Printing,"After reboot, Workstation makes unusual noise and becomes very hot. This blocks normal work Problem occurs both before and after reboot."
+grouped,internal,RAW:1346,Security,Software,"After the latest update, Endpoint security agent reported malware activity. Tried reconnecting but the problem remains"
+grouped,internal,RAW:1353,Printing,VPN,User reports that Network printer disappeared after Windows update. This blocks normal work
+grouped,internal,RAW:1363,Email,Printing,"After the latest update, Attachments cannot be opened from received email Issue affects only one device."
+grouped,internal,RAW:1376,Printing,VPN,"On the company laptop, Network printer disappeared after Windows update. Other users seem unaffected"
+grouped,internal,RAW:1383,Email,Security,User reports that Attachments cannot be opened from received email. Tried reconnecting but the problem remains
+grouped,internal,RAW:1424,Hardware,Software,"After reboot, External monitor shows no signal after reconnecting. It worked yesterday"
+grouped,internal,RAW:1426,Email,Printing,"Since this morning, Cannot send messages to external recipients No recent hardware changes were made."
+grouped,internal,RAW:1434,Network,Access,Issue: No access to the corporate network after reconnecting the cable. The issue started today
+grouped,internal,RAW:1437,Email,Access,Cannot send messages to external recipients. Other users seem unaffected
+grouped,internal,RAW:1446,Printing,VPN,Please help: Network printer disappeared after Windows update
+grouped,internal,RAW:1457,Email,Software,"After the latest update, Attachments cannot be opened from received email. Reboot did not help"
+grouped,internal,RAW:1462,Network,Access,"After reboot, Wi-Fi connects but there is no access to company resources. This blocks normal work No recent hardware changes were made."
+grouped,internal,RAW:1469,Printing,VPN,Network printer disappeared after Windows update. Tried reconnecting but the problem remains
+grouped,internal,RAW:1480,Hardware,Printing,"Since this morning, Workstation makes unusual noise and becomes very hot. Tried reconnecting but the problem remains No recent hardware changes were made."
+grouped,internal,RAW:1481,Email,Software,"After the latest update, Attachments cannot be opened from received email. Please investigate"
+grouped,internal,RAW:1496,Email,Access,Cannot send messages to external recipients. This blocks normal work
+grouped,internal,RAW:1497,Access,Security,"Since this morning, Account is locked after several login attempts. Please investigate Problem occurs both before and after reboot."
+grouped,internal,RAW:1505,Hardware,Printing,"Since this morning, Workstation makes unusual noise and becomes very hot. This blocks normal work"
+grouped,internal,RAW:1521,Hardware,Software,External monitor shows no signal after reconnecting. Please investigate User is working remotely.
+grouped,internal,RAW:1532,Access,Security,"After reboot, Account is locked after several login attempts. Tried reconnecting but the problem remains"
+grouped,internal,RAW:1547,Email,Collaboration,Please help: Attachments cannot be opened from received email User is working remotely.
+grouped,internal,RAW:1554,Printing,VPN,"After reboot, Network printer disappeared after Windows update. It worked yesterday"
+grouped,internal,RAW:1575,Access,Security,Please help: Account is locked after several login attempts No recent hardware changes were made.
+grouped,internal,RAW:1577,Email,Access,User reports that Cannot send messages to external recipients. It worked yesterday
+grouped,internal,RAW:1590,Email,Access,Please help: Cannot send messages to external recipients. Other users seem unaffected
+grouped,internal,RAW:1593,Printing,VPN,User reports that Network printer disappeared after Windows update. Reboot did not help
+grouped,internal,RAW:1612,Printing,VPN,User reports that Network printer disappeared after Windows update. It worked yesterday
+grouped,internal,RAW:1623,Collaboration,Hardware,User reports that Screen sharing does not start in the meeting. Reboot did not help Error appears intermittently.
+grouped,internal,RAW:1653,Security,Software,"After the latest update, Endpoint security agent reported malware activity. Other users seem unaffected"
+grouped,internal,RAW:1656,Security,Software,Endpoint security agent reported malware activity. Tried reconnecting but the problem remains
+grouped,internal,RAW:1664,Printing,VPN,Network printer disappeared after Windows update
+grouped,internal,RAW:1673,Network,Access,User reports that No access to the corporate network after reconnecting the cable. Reboot did not help Problem occurs both before and after reboot.
+grouped,internal,RAW:1674,Email,Security,User reports that Attachments cannot be opened from received email. Please investigate
+grouped,internal,RAW:1705,Hardware,Network,Please help: Workstation makes unusual noise and becomes very hot. It worked yesterday
+grouped,internal,RAW:1725,Printing,VPN,Issue: Network printer disappeared after Windows update. Please investigate
+grouped,internal,RAW:1734,Email,Printing,"After reboot, Attachments cannot be opened from received email. The issue started today"
+grouped,internal,RAW:1766,Network,Access,"On the company laptop, Wi-Fi connects but there is no access to company resources. Please investigate User is working remotely."
+grouped,internal,RAW:1804,Hardware,Network,Issue: Workstation makes unusual noise and becomes very hot
+grouped,internal,RAW:1813,Network,Access,"Since this morning, No access to the corporate network after reconnecting the cable. It worked yesterday"
+grouped,internal,RAW:1815,Collaboration,Hardware,"Since this morning, Screen sharing does not start in the meeting. The issue started today Issue affects only one device."
+grouped,internal,RAW:1821,Hardware,Printing,Workstation makes unusual noise and becomes very hot. Tried reconnecting but the problem remains
+grouped,internal,RAW:1825,Printing,VPN,"On the company laptop, Network printer disappeared after Windows update. Reboot did not help User is working remotely."
+grouped,internal,RAW:1838,Security,Printing,"Since this morning, Endpoint security agent reported malware activity. Reboot did not help No recent hardware changes were made."
+grouped,internal,RAW:1849,Access,Security,"After reboot, Account is locked after several login attempts. Other users seem unaffected"
+grouped,internal,RAW:1883,Network,Access,User reports that No access to the corporate network after reconnecting the cable. This blocks normal work
+grouped,internal,RAW:1910,Security,Hardware,Issue: Endpoint security agent reported malware activity. Other users seem unaffected
+grouped,internal,RAW:1915,Email,Printing,Issue: Attachments cannot be opened from received email. The issue started today
+grouped,internal,RAW:1919,Hardware,Software,"After the latest update, Workstation makes unusual noise and becomes very hot. This blocks normal work"
+grouped,internal,RAW:1937,Email,Access,User reports that Cannot send messages to external recipients. The issue started today
+grouped,internal,RAW:1940,Network,Access,Wi-Fi connects but there is no access to company resources. The issue started today
+grouped,internal,RAW:1946,Hardware,Network,"After reboot, Workstation makes unusual noise and becomes very hot"
+grouped,internal,RAW:1967,Hardware,Printing,Workstation makes unusual noise and becomes very hot. This blocks normal work
+grouped,internal,RAW:1981,Email,Security,Attachments cannot be opened from received email. It worked yesterday
+grouped,internal,RAW:1982,Network,Access,Issue: No access to the corporate network after reconnecting the cable. Other users seem unaffected
+grouped,internal,RAW:2008,Security,Hardware,Issue: Endpoint security agent reported malware activity. The issue started today
+grouped,internal,RAW:2021,VPN,Software,"After the latest update, VPN disconnects several minutes after login. The issue started today Problem occurs both before and after reboot."
+grouped,internal,RAW:2076,Network,Access,"After reboot, No access to the corporate network after reconnecting the cable. The issue started today Error appears intermittently."
+grouped,internal,RAW:2085,Email,Printing,Please help: Attachments cannot be opened from received email. This blocks normal work
+grouped,internal,RAW:2086,Hardware,Printing,User reports that Workstation makes unusual noise and becomes very hot. Tried reconnecting but the problem remains Error appears intermittently.
+grouped,internal,RAW:2089,Printing,VPN,"After the latest update, Network printer disappeared after Windows update. Reboot did not help"
+grouped,internal,RAW:2102,Hardware,Software,User reports that External monitor shows no signal after reconnecting. Please investigate User is working remotely.
+grouped,internal,RAW:2106,Hardware,Software,"After the latest update, Workstation makes unusual noise and becomes very hot"
+grouped,internal,RAW:2123,Access,Security,"After the latest update, Account is locked after several login attempts Problem occurs both before and after reboot."
+grouped,internal,RAW:2125,Email,Software,"After the latest update, Cannot send messages to external recipients. This blocks normal work"
+grouped,internal,RAW:2145,Security,Hardware,"On the company laptop, Endpoint security agent reported malware activity. The issue started today"
+grouped,internal,RAW:2146,Access,Security,User reports that Account is locked after several login attempts. The issue started today
+grouped,internal,RAW:2151,Software,Access,Please help: Desktop application closes when opening a report Issue affects only one device.
+grouped,internal,RAW:2167,Printing,VPN,Please help: Network printer disappeared after Windows update. The issue started today
+grouped,internal,RAW:2169,Security,Printing,"Since this morning, Endpoint security agent reported malware activity"
+grouped,internal,RAW:2177,Hardware,Printing,"After reboot, Workstation makes unusual noise and becomes very hot. The issue started today"
+grouped,internal,RAW:2198,Network,Access,Please help: Wi-Fi connects but there is no access to company resources. This blocks normal work
+grouped,internal,RAW:2199,Network,Access,Please help: No access to the corporate network after reconnecting the cable. Please investigate
+grouped,internal,RAW:2222,Access,Security,User reports that Account is locked after several login attempts. Reboot did not help
+grouped,internal,RAW:2237,Hardware,Software,"After the latest update, Workstation makes unusual noise and becomes very hot. The issue started today"
+grouped,internal,RAW:2270,Access,Security,"After the latest update, Account is locked after several login attempts. Other users seem unaffected"
+grouped,internal,RAW:2285,Access,Security,User reports that Account is locked after several login attempts. Please investigate Problem occurs both before and after reboot.
+grouped,internal,RAW:2300,Email,Software,"After the latest update, Attachments cannot be opened from received email. The issue started today"
+grouped,internal,RAW:2310,Security,Hardware,Please help: Endpoint security agent reported malware activity. Please investigate
+grouped,internal,RAW:2319,Email,Security,Issue: Attachments cannot be opened from received email
+grouped,internal,RAW:2328,Network,Access,"After the latest update, Wi-Fi connects but there is no access to company resources. The issue started today"
+grouped,internal,RAW:2347,Hardware,Printing,Workstation makes unusual noise and becomes very hot. The issue started today
+grouped,internal,RAW:2353,Hardware,Printing,Please help: Workstation makes unusual noise and becomes very hot. The issue started today
+grouped,internal,RAW:2357,Security,Software,User reports that Endpoint security agent reported malware activity. The issue started today
+grouped,internal,RAW:2361,Hardware,Printing,Workstation makes unusual noise and becomes very hot. Reboot did not help
+grouped,internal,RAW:2427,Network,Access,Wi-Fi connects but there is no access to company resources. Tried reconnecting but the problem remains
+grouped,internal,RAW:2433,Access,Security,"On the company laptop, Account is locked after several login attempts. It worked yesterday"
+grouped,internal,RAW:2438,Network,Software,"After the latest update, No access to the corporate network after reconnecting the cable. Tried reconnecting but the problem remains"
+grouped,internal,RAW:2443,Security,Printing,Endpoint security agent reported malware activity. Please investigate
+grouped,internal,RAW:2467,Access,Security,Account is locked after several login attempts. Please investigate
+grouped,internal,RAW:2485,Hardware,Network,"After reboot, Workstation makes unusual noise and becomes very hot. It worked yesterday"
+grouped,internal,RAW:2511,Network,Access,"Since this morning, Wi-Fi connects but there is no access to company resources. Reboot did not help"
+grouped,internal,RAW:2513,Email,Printing,Attachments cannot be opened from received email. Tried reconnecting but the problem remains
+grouped,internal,RAW:2516,Security,Software,"Since this morning, Endpoint security agent reported malware activity. It worked yesterday"
+grouped,internal,RAW:2521,Network,Access,Please help: Wi-Fi connects but there is no access to company resources No recent hardware changes were made.
+grouped,internal,RAW:2544,Email,VPN,"After reboot, Cannot send messages to external recipients. Other users seem unaffected"
+grouped,internal,RAW:2546,Access,Security,"On the company laptop, Account is locked after several login attempts. The issue started today User is working remotely."
+grouped,internal,RAW:2597,Security,Printing,User reports that Endpoint security agent reported malware activity. Reboot did not help
+grouped,internal,RAW:2610,Access,Security,Please help: Account is locked after several login attempts. Other users seem unaffected
+grouped,internal,RAW:2629,Access,Security,Please help: Account is locked after several login attempts. Other users seem unaffected No recent hardware changes were made.
+grouped,internal,RAW:2636,Network,Access,"After reboot, No access to the corporate network after reconnecting the cable"
+grouped,internal,RAW:2650,Printing,VPN,"After the latest update, Network printer disappeared after Windows update. Tried reconnecting but the problem remains"
+grouped,internal,RAW:2655,Printing,VPN,"On the company laptop, Network printer disappeared after Windows update. The issue started today"
+grouped,internal,RAW:2659,Hardware,Printing,Please help: Workstation makes unusual noise and becomes very hot. Reboot did not help Problem occurs both before and after reboot.
+grouped,internal,RAW:2706,Access,Security,Please help: Account is locked after several login attempts. Please investigate Issue affects only one device.
+grouped,internal,RAW:2720,Access,Security,User reports that Account is locked after several login attempts. It worked yesterday
+grouped,internal,RAW:2725,Security,Hardware,Please help: Endpoint security agent reported malware activity. Reboot did not help
+grouped,internal,RAW:2734,Network,Access,"After reboot, No access to the corporate network after reconnecting the cable. Tried reconnecting but the problem remains"
+grouped,internal,RAW:2736,Hardware,Software,Issue: Workstation makes unusual noise and becomes very hot. Tried reconnecting but the problem remains User is working remotely.
+grouped,internal,RAW:2770,Email,Software,"After the latest update, Attachments cannot be opened from received email. This blocks normal work"
+grouped,internal,RAW:2786,Email,Security,User reports that Attachments cannot be opened from received email. Reboot did not help
+grouped,internal,RAW:2802,Hardware,Printing,User reports that Workstation makes unusual noise and becomes very hot. This blocks normal work
+grouped,internal,RAW:2826,Email,Security,User reports that Attachments cannot be opened from received email
+grouped,internal,RAW:2838,Network,Access,Wi-Fi connects but there is no access to company resources. Please investigate
+grouped,internal,RAW:2845,Email,Security,"On the company laptop, Attachments cannot be opened from received email. Please investigate Error appears intermittently."
+grouped,internal,RAW:2862,Network,Access,"Since this morning, Wi-Fi connects but there is no access to company resources. The issue started today"
+grouped,internal,RAW:2863,Email,Security,"On the company laptop, Attachments cannot be opened from received email. Tried reconnecting but the problem remains"
+grouped,internal,RAW:2884,Network,Access,"Since this morning, Wi-Fi connects but there is no access to company resources. The issue started today User is working remotely."
+grouped,internal,RAW:2889,Email,Security,Please help: Attachments cannot be opened from received email
+grouped,internal,RAW:2896,Printing,VPN,Network printer disappeared after Windows update. It worked yesterday
+grouped,internal,RAW:2898,Printing,VPN,Please help: Network printer disappeared after Windows update. Reboot did not help
+grouped,internal,RAW:2907,Network,Access,Issue: Wi-Fi connects but there is no access to company resources. This blocks normal work Issue affects only one device.
+grouped,internal,RAW:2948,Email,Access,Cannot send messages to external recipients
+grouped,internal,RAW:2954,Network,Access,Issue: Wi-Fi connects but there is no access to company resources. Other users seem unaffected
+grouped,internal,RAW:2961,Email,Printing,Attachments cannot be opened from received email. This blocks normal work
+grouped,internal,RAW:2991,VPN,Hardware,VPN disconnects several minutes after login. This blocks normal work No recent hardware changes were made.
+grouped,internal,RAW:3008,Hardware,Network,Please help: Workstation makes unusual noise and becomes very hot
+grouped,internal,RAW:3019,Security,Software,"After reboot, Endpoint security agent reported malware activity. It worked yesterday"
+grouped,internal,RAW:3024,Printing,VPN,"After reboot, Network printer disappeared after Windows update. Please investigate"
+grouped,internal,RAW:3031,Access,Security,Issue: Account is locked after several login attempts Issue affects only one device.
+grouped,internal,RAW:3045,Network,Access,User reports that No access to the corporate network after reconnecting the cable. It worked yesterday
+grouped,internal,RAW:3048,Printing,VPN,"After the latest update, Network printer disappeared after Windows update. Please investigate Issue affects only one device."
+grouped,internal,RAW:3058,Email,Printing,Attachments cannot be opened from received email. The issue started today
+grouped,internal,RAW:3075,Hardware,Software,"After the latest update, External monitor shows no signal after reconnecting. The issue started today"
+grouped,internal,RAW:3112,Email,Access,User reports that Cannot send messages to external recipients
+grouped,internal,RAW:3143,Access,Security,"Since this morning, Account is locked after several login attempts. Please investigate"
+grouped,internal,RAW:3154,Network,Access,"On the company laptop, No access to the corporate network after reconnecting the cable. The issue started today"
+grouped,internal,RAW:3156,Access,Security,Issue: Account is locked after several login attempts
+grouped,internal,RAW:3200,Network,Access,Please help: No access to the corporate network after reconnecting the cable. Reboot did not help
+grouped,internal,RAW:3203,Network,Access,"On the company laptop, Wi-Fi connects but there is no access to company resources. This blocks normal work"
+grouped,internal,RAW:3206,Security,Hardware,"On the company laptop, Endpoint security agent reported malware activity Issue affects only one device."
+grouped,internal,RAW:3209,Email,Access,Issue: Cannot send messages to external recipients. Other users seem unaffected
+grouped,internal,RAW:3215,Security,Software,"Since this morning, Endpoint security agent reported malware activity. Tried reconnecting but the problem remains"
+grouped,internal,RAW:3236,Hardware,Software,"After the latest update, External monitor shows no signal after reconnecting. Reboot did not help"
+grouped,internal,RAW:3243,Printing,VPN,"After reboot, Network printer disappeared after Windows update. The issue started today"
+grouped,internal,RAW:3248,Network,Access,"On the company laptop, No access to the corporate network after reconnecting the cable"
+grouped,internal,RAW:3250,Network,Access,Wi-Fi connects but there is no access to company resources. It worked yesterday
+grouped,internal,RAW:3255,Email,Software,"After the latest update, Cannot send messages to external recipients. Other users seem unaffected"
+grouped,internal,RAW:3268,Hardware,Printing,User reports that Workstation makes unusual noise and becomes very hot. Please investigate
+grouped,internal,RAW:3272,Printing,VPN,"Since this morning, Network printer disappeared after Windows update. Please investigate"
+grouped,internal,RAW:3279,Printing,VPN,User reports that Network printer disappeared after Windows update. The issue started today
+grouped,internal,RAW:3298,Printing,VPN,Network printer disappeared after Windows update. Reboot did not help
+grouped,internal,RAW:3340,Network,Access,"After reboot, Wi-Fi connects but there is no access to company resources. It worked yesterday Problem occurs both before and after reboot."
+grouped,internal,RAW:3357,Email,Printing,"Since this morning, Attachments cannot be opened from received email. Reboot did not help Issue affects only one device."
+grouped,internal,RAW:3364,Hardware,Printing,Workstation makes unusual noise and becomes very hot. Other users seem unaffected No recent hardware changes were made.
+grouped,internal,RAW:3374,Email,Software,"After the latest update, Cannot send messages to external recipients"
+grouped,internal,RAW:3378,Hardware,Software,"After the latest update, External monitor shows no signal after reconnecting. Tried reconnecting but the problem remains"
+grouped,internal,RAW:3383,Access,Security,Issue: Account is locked after several login attempts. Tried reconnecting but the problem remains
+grouped,internal,RAW:3384,Printing,VPN,"On the company laptop, Network printer disappeared after Windows update. It worked yesterday User is working remotely."
+grouped,internal,RAW:3412,Collaboration,Hardware,"On the company laptop, Screen sharing does not start in the meeting. The issue started today"
+grouped,internal,RAW:3417,Network,Access,"After the latest update, Wi-Fi connects but there is no access to company resources. This blocks normal work"
+grouped,internal,RAW:3428,Access,Security,"After the latest update, Account is locked after several login attempts. It worked yesterday"
+grouped,internal,RAW:3483,Network,Access,"After reboot, Wi-Fi connects but there is no access to company resources. Tried reconnecting but the problem remains Problem occurs both before and after reboot."
+grouped,internal,RAW:3489,Network,Access,"On the company laptop, Wi-Fi connects but there is no access to company resources. It worked yesterday"
+grouped,internal,RAW:3492,Network,Access,"After reboot, Wi-Fi connects but there is no access to company resources. Reboot did not help"
+grouped,internal,RAW:3494,Printing,VPN,"After reboot, Network printer disappeared after Windows update. This blocks normal work"
+grouped,internal,RAW:3542,Hardware,Printing,"Since this morning, Workstation makes unusual noise and becomes very hot. Please investigate"
+grouped,internal,RAW:3562,Network,Access,User reports that Wi-Fi connects but there is no access to company resources. The issue started today
+grouped,internal,RAW:3563,Access,Security,"On the company laptop, Account is locked after several login attempts. Tried reconnecting but the problem remains"
+grouped,internal,RAW:3581,Email,VPN,"After reboot, Cannot send messages to external recipients. Please investigate"
+grouped,internal,RAW:3582,Printing,VPN,User reports that Network printer disappeared after Windows update. Other users seem unaffected
+grouped,internal,RAW:3602,Email,Printing,"Since this morning, Attachments cannot be opened from received email. Tried reconnecting but the problem remains Error appears intermittently."
+grouped,internal,RAW:3609,Printing,VPN,Please help: Network printer disappeared after Windows update. Please investigate
+grouped,internal,RAW:3630,Security,Software,"Since this morning, Endpoint security agent reported malware activity. Tried reconnecting but the problem remains Problem occurs both before and after reboot."
+grouped,internal,RAW:3632,Software,Access,User reports that Desktop application closes when opening a report. Reboot did not help
+grouped,internal,RAW:3653,Email,Access,Please help: Cannot send messages to external recipients. This blocks normal work
+grouped,internal,RAW:3658,Security,Printing,"Since this morning, Endpoint security agent reported malware activity. Please investigate"
+grouped,internal,RAW:3690,Hardware,Printing,"After reboot, Workstation makes unusual noise and becomes very hot. This blocks normal work"
+grouped,internal,RAW:3708,Email,Access,User reports that Cannot send messages to external recipients. This blocks normal work User is working remotely.
+grouped,internal,RAW:3716,Security,Software,"After the latest update, Endpoint security agent reported malware activity. Reboot did not help Error appears intermittently."
+grouped,internal,RAW:3738,Printing,VPN,Network printer disappeared after Windows update. The issue started today Issue affects only one device.
+grouped,internal,RAW:3756,Hardware,Network,User reports that Workstation makes unusual noise and becomes very hot
+grouped,internal,RAW:3757,Email,Security,"On the company laptop, Attachments cannot be opened from received email. The issue started today"
+grouped,internal,RAW:3765,Email,Security,"On the company laptop, Attachments cannot be opened from received email"
+grouped,internal,RAW:3798,Network,Access,"After reboot, No access to the corporate network after reconnecting the cable. Other users seem unaffected Error appears intermittently."
+grouped,internal,RAW:3805,Network,Access,Issue: No access to the corporate network after reconnecting the cable. It worked yesterday User is working remotely.
+grouped,internal,RAW:3806,Security,Hardware,Endpoint security agent reported malware activity. The issue started today
+grouped,internal,RAW:3823,Network,Access,"After the latest update, No access to the corporate network after reconnecting the cable. Please investigate User is working remotely."
+grouped,internal,RAW:3830,Network,Access,"After the latest update, No access to the corporate network after reconnecting the cable. It worked yesterday"
+grouped,internal,RAW:3832,Email,Access,User reports that Cannot send messages to external recipients. Other users seem unaffected
+grouped,internal,RAW:3851,Network,Access,No access to the corporate network after reconnecting the cable. This blocks normal work
+grouped,internal,RAW:3863,Security,Hardware,"On the company laptop, Endpoint security agent reported malware activity. Tried reconnecting but the problem remains"
+grouped,internal,RAW:3899,Email,Printing,"Since this morning, Attachments cannot be opened from received email. Please investigate"
+grouped,internal,RAW:3957,Printing,VPN,Network printer disappeared after Windows update. Other users seem unaffected
+grouped,internal,RAW:3962,Printing,VPN,"Since this morning, Network printer disappeared after Windows update. Other users seem unaffected"
+grouped,internal,RAW:3976,Security,Software,"After reboot, Endpoint security agent reported malware activity. Other users seem unaffected"
+grouped,internal,RAW:4026,Printing,VPN,"On the company laptop, Network printer disappeared after Windows update. Please investigate"
+grouped,internal,RAW:4047,Network,Access,"On the company laptop, Wi-Fi connects but there is no access to company resources"
+grouped,internal,RAW:4051,Collaboration,Hardware,"On the company laptop, Screen sharing does not start in the meeting Problem occurs both before and after reboot."
+grouped,internal,RAW:4068,Access,Security,"Since this morning, Account is locked after several login attempts. This blocks normal work"
+grouped,internal,RAW:4072,Email,Security,User reports that Attachments cannot be opened from received email. This blocks normal work
+grouped,internal,RAW:4099,Email,Security,"On the company laptop, Attachments cannot be opened from received email. Other users seem unaffected"
+grouped,internal,RAW:4127,Network,Access,User reports that Wi-Fi connects but there is no access to company resources. Please investigate No recent hardware changes were made.
+grouped,internal,RAW:4133,Network,Access,Please help: No access to the corporate network after reconnecting the cable. Tried reconnecting but the problem remains Problem occurs both before and after reboot.
+grouped,internal,RAW:4134,Hardware,Printing,"Since this morning, Workstation makes unusual noise and becomes very hot"
+grouped,internal,RAW:4142,Access,Security,Account is locked after several login attempts. Other users seem unaffected User is working remotely.
+grouped,internal,RAW:4145,Network,Access,Issue: Wi-Fi connects but there is no access to company resources. Please investigate
+grouped,internal,RAW:4152,Network,Access,User reports that Wi-Fi connects but there is no access to company resources. Other users seem unaffected
+grouped,internal,RAW:4171,Printing,VPN,Please help: Network printer disappeared after Windows update. It worked yesterday
+grouped,internal,RAW:4173,Network,Access,"Since this morning, No access to the corporate network after reconnecting the cable"
+grouped,internal,RAW:4182,Access,Security,"On the company laptop, Account is locked after several login attempts. Other users seem unaffected"
+grouped,internal,RAW:4200,Printing,VPN,"On the company laptop, Network printer disappeared after Windows update. Other users seem unaffected Issue affects only one device."
+grouped,internal,RAW:4209,Access,Security,Issue: Account is locked after several login attempts. Reboot did not help
+grouped,internal,RAW:4215,Collaboration,Hardware,Issue: Screen sharing does not start in the meeting. This blocks normal work Problem occurs both before and after reboot.
+grouped,internal,RAW:4247,Printing,VPN,"On the company laptop, Network printer disappeared after Windows update"
+grouped,internal,RAW:4280,Printing,VPN,Please help: Network printer disappeared after Windows update User is working remotely.
+grouped,internal,RAW:4286,Network,Access,Issue: Wi-Fi connects but there is no access to company resources
+grouped,internal,RAW:4294,Hardware,Software,"After reboot, External monitor shows no signal after reconnecting"
+grouped,internal,RAW:4303,Network,Access,"After the latest update, Wi-Fi connects but there is no access to company resources. Reboot did not help"
+grouped,internal,RAW:4307,Network,Access,"On the company laptop, Wi-Fi connects but there is no access to company resources. Other users seem unaffected User is working remotely."
+grouped,internal,RAW:4376,Network,Access,Issue: Wi-Fi connects but there is no access to company resources. The issue started today No recent hardware changes were made.
+grouped,internal,RAW:4424,Printing,VPN,Network printer disappeared after Windows update. This blocks normal work
+grouped,internal,RAW:4426,Network,Access,Please help: Wi-Fi connects but there is no access to company resources
+grouped,internal,RAW:4429,Software,Access,Please help: Desktop application closes when opening a report. The issue started today Issue affects only one device.
+grouped,internal,RAW:4433,Access,Security,Please help: Account is locked after several login attempts. This blocks normal work
+grouped,internal,RAW:4466,Network,Access,"Since this morning, No access to the corporate network after reconnecting the cable. Tried reconnecting but the problem remains"
+grouped,internal,RAW:4478,Access,Security,Issue: Account is locked after several login attempts. Reboot did not help No recent hardware changes were made.
+grouped,internal,RAW:4479,Network,Access,No access to the corporate network after reconnecting the cable. The issue started today
+grouped,internal,RAW:4522,Network,Access,Please help: Wi-Fi connects but there is no access to company resources. Please investigate User is working remotely.
+grouped,internal,RAW:4542,Network,Access,No access to the corporate network after reconnecting the cable. It worked yesterday
+grouped,internal,RAW:4584,Hardware,Printing,User reports that Workstation makes unusual noise and becomes very hot. The issue started today
+grouped,internal,RAW:4607,Email,Software,"After the latest update, Attachments cannot be opened from received email. Other users seem unaffected"
+grouped,internal,RAW:4613,Email,Printing,Issue: Attachments cannot be opened from received email. This blocks normal work
+grouped,internal,RAW:4633,Printing,VPN,Please help: Network printer disappeared after Windows update. Please investigate Issue affects only one device.
+grouped,internal,RAW:4660,Email,Printing,Please help: Attachments cannot be opened from received email. Tried reconnecting but the problem remains
+grouped,internal,RAW:4672,Printing,VPN,Issue: Network printer disappeared after Windows update. Reboot did not help
+grouped,internal,RAW:4673,Security,Hardware,Issue: Endpoint security agent reported malware activity. Other users seem unaffected Error appears intermittently.
+grouped,internal,RAW:4705,Hardware,Software,"After reboot, External monitor shows no signal after reconnecting. The issue started today"
+grouped,internal,RAW:4738,Email,Software,"After the latest update, Attachments cannot be opened from received email. Other users seem unaffected No recent hardware changes were made."
+grouped,internal,RAW:4745,Email,Printing,"After reboot, Attachments cannot be opened from received email. This blocks normal work"
+grouped,internal,RAW:4767,Email,Printing,Attachments cannot be opened from received email. Tried reconnecting but the problem remains Error appears intermittently.
+grouped,internal,RAW:4800,Network,Access,User reports that Wi-Fi connects but there is no access to company resources. This blocks normal work
+grouped,internal,RAW:4821,Network,Access,User reports that No access to the corporate network after reconnecting the cable. Reboot did not help
+grouped,internal,RAW:4852,Hardware,Network,"After reboot, Workstation makes unusual noise and becomes very hot. Please investigate"
+grouped,internal,RAW:4908,Security,Hardware,"On the company laptop, Endpoint security agent reported malware activity. Please investigate"
+grouped,internal,RAW:4911,Network,Access,"On the company laptop, No access to the corporate network after reconnecting the cable. Please investigate"
+grouped,internal,RAW:4929,Email,Printing,User reports that Attachments cannot be opened from received email. The issue started today Problem occurs both before and after reboot.
+grouped,internal,RAW:4938,Email,Security,Attachments cannot be opened from received email. Please investigate
+grouped,internal,RAW:4985,Email,Access,User reports that Cannot send messages to external recipients. Tried reconnecting but the problem remains
+grouped,internal,RAW:5061,Hardware,Software,"After reboot, Workstation makes unusual noise and becomes very hot. Tried reconnecting but the problem remains"
+grouped,internal,RAW:5066,Printing,VPN,Issue: Network printer disappeared after Windows update. It worked yesterday
+grouped,internal,RAW:5136,Printing,VPN,"Since this morning, Network printer disappeared after Windows update. The issue started today"
+grouped,internal,RAW:5142,Hardware,Software,"After the latest update, External monitor shows no signal after reconnecting. Reboot did not help User is working remotely."
+grouped,internal,RAW:5145,Security,Software,"After reboot, Endpoint security agent reported malware activity"
+grouped,internal,RAW:5176,Printing,VPN,"On the company laptop, Network printer disappeared after Windows update. It worked yesterday"
+grouped,internal,RAW:5194,Software,Access,Issue: Desktop application closes when opening a report
+grouped,internal,RAW:5208,Hardware,Software,"After the latest update, External monitor shows no signal after reconnecting. This blocks normal work Error appears intermittently."
+grouped,internal,RAW:5284,Network,Access,"After the latest update, No access to the corporate network after reconnecting the cable. Other users seem unaffected"
+grouped,internal,RAW:5289,Email,Access,"Since this morning, Cannot send messages to external recipients"
+grouped,internal,RAW:5297,Network,Access,User reports that No access to the corporate network after reconnecting the cable. The issue started today
+grouped,internal,RAW:5299,Hardware,Software,"After the latest update, External monitor shows no signal after reconnecting. This blocks normal work"
+grouped,internal,RAW:5310,Network,Access,Issue: No access to the corporate network after reconnecting the cable. Other users seem unaffected Issue affects only one device.
+grouped,internal,RAW:5327,Hardware,Software,"After the latest update, Workstation makes unusual noise and becomes very hot No recent hardware changes were made."
+grouped,internal,RAW:5331,Email,Security,Please help: Attachments cannot be opened from received email. Please investigate
+grouped,internal,RAW:5343,VPN,Hardware,Issue: VPN disconnects several minutes after login. This blocks normal work No recent hardware changes were made.
+grouped,internal,RAW:5347,Access,Security,"After the latest update, Account is locked after several login attempts"
+grouped,internal,RAW:5357,Security,Hardware,Please help: Endpoint security agent reported malware activity. This blocks normal work
+grouped,internal,RAW:5359,Hardware,Software,"After the latest update, Workstation makes unusual noise and becomes very hot. It worked yesterday"
+grouped,internal,RAW:5386,Email,Security,User reports that Attachments cannot be opened from received email. The issue started today
+grouped,internal,RAW:5400,Access,Security,"After reboot, Account is locked after several login attempts. Reboot did not help"
+grouped,internal,RAW:5404,Email,Access,"After reboot, Cannot send messages to external recipients. Other users seem unaffected Problem occurs both before and after reboot."
+grouped,internal,RAW:5417,Security,Software,"After the latest update, Endpoint security agent reported malware activity. This blocks normal work"
+grouped,internal,RAW:5419,Printing,VPN,"After the latest update, Network printer disappeared after Windows update. This blocks normal work"
+grouped,internal,RAW:5434,Hardware,Network,Issue: Workstation makes unusual noise and becomes very hot. Please investigate
+grouped,internal,RAW:5462,Network,Access,Issue: No access to the corporate network after reconnecting the cable. This blocks normal work
+grouped,internal,RAW:5506,Access,Security,Account is locked after several login attempts. Reboot did not help
+grouped,internal,RAW:5523,Printing,VPN,Network printer disappeared after Windows update. Please investigate
+grouped,internal,RAW:5546,Hardware,Software,"After the latest update, Workstation makes unusual noise and becomes very hot. Please investigate User is working remotely."
+grouped,internal,RAW:5551,Printing,VPN,"Since this morning, Network printer disappeared after Windows update. It worked yesterday Problem occurs both before and after reboot."
+grouped,internal,RAW:5556,Security,Printing,Endpoint security agent reported malware activity. Other users seem unaffected
+grouped,internal,RAW:5569,Hardware,Printing,User reports that Workstation makes unusual noise and becomes very hot. It worked yesterday Issue affects only one device.
+grouped,internal,RAW:5591,Email,Access,User reports that Cannot send messages to external recipients. This blocks normal work
+grouped,internal,RAW:5607,Hardware,Network,Workstation makes unusual noise and becomes very hot. Please investigate
+grouped,internal,RAW:5614,Access,Security,Please help: Account is locked after several login attempts. Tried reconnecting but the problem remains
+grouped,internal,RAW:5641,Network,Access,"Since this morning, No access to the corporate network after reconnecting the cable. Tried reconnecting but the problem remains Error appears intermittently."
+grouped,internal,RAW:5714,Access,Security,"After the latest update, Account is locked after several login attempts. This blocks normal work"
+grouped,internal,RAW:5716,Network,Access,Please help: No access to the corporate network after reconnecting the cable. This blocks normal work
+grouped,internal,RAW:5738,Access,Security,Please help: Account is locked after several login attempts. Reboot did not help
+grouped,internal,RAW:5740,Printing,VPN,Please help: Network printer disappeared after Windows update Issue affects only one device.
+grouped,internal,RAW:5752,Collaboration,Hardware,"On the company laptop, Screen sharing does not start in the meeting. Tried reconnecting but the problem remains"
+grouped,internal,RAW:5756,Hardware,Printing,Please help: Workstation makes unusual noise and becomes very hot. Reboot did not help
+grouped,internal,RAW:5768,Email,Printing,"Since this morning, Attachments cannot be opened from received email. Tried reconnecting but the problem remains"
+grouped,internal,RAW:5787,Security,Hardware,"On the company laptop, Endpoint security agent reported malware activity. This blocks normal work"
+grouped,internal,RAW:5806,Hardware,Printing,Workstation makes unusual noise and becomes very hot. The issue started today Problem occurs both before and after reboot.
+grouped,internal,RAW:5822,Printing,VPN,"On the company laptop, Network printer disappeared after Windows update. The issue started today No recent hardware changes were made."
+grouped,internal,RAW:5841,Hardware,Printing,"Since this morning, Workstation makes unusual noise and becomes very hot. Tried reconnecting but the problem remains"
+grouped,internal,RAW:5862,Email,Printing,Please help: Attachments cannot be opened from received email. Other users seem unaffected No recent hardware changes were made.
+grouped,internal,RAW:5873,Email,Printing,Please help: Attachments cannot be opened from received email. Reboot did not help
+grouped,internal,RAW:5977,Security,Hardware,"On the company laptop, Endpoint security agent reported malware activity. Other users seem unaffected"
+grouped,internal,RAW:5997,Network,Access,"After the latest update, No access to the corporate network after reconnecting the cable. Reboot did not help"
+grouped,holdout,HOLD001,Access,Security,"Please restore my account. My contract was extended last week, but today sign-in says that the account has expired."
+grouped,holdout,HOLD002,Access,Software,I replaced my phone and no longer have the authenticator entries used for work. I need to register a new MFA device.
+grouped,holdout,HOLD003,Access,Security,The password recovery page rejects my recovery answers. Can the help desk start a password reset for my work account?
+grouped,holdout,HOLD006,Access,Security,Could you remove my temporary administrator rights? The maintenance task is finished and my account should return to its standard permissions.
+grouped,holdout,HOLD008,Access,Email,"My hardware security key is registered, but the account portal keeps asking me to enroll a second factor again. I cannot complete the authentication setup."
+grouped,holdout,HOLD009,Access,Network,I entered my passwrod too many times at the kiosk and my employee account is now loked. Please unlock it.
+grouped,holdout,HOLD012,Collaboration,Security,Messages I send in the project chat stay on a spinning circle. Other people can post in the same conversation and my browser loads normally.
+grouped,holdout,HOLD019,Collaboration,Email,The whitebaord in our online workshop keeps deleting new sticky notes when another participant moves an item. Can you check the shared board?
+grouped,holdout,HOLD020,Collaboration,Email,"I get no desktop notifcations for direct chat messages, even though chat alerts are enabled. Mentions in group channels still notify me."
+grouped,holdout,HOLD024,Email,Security,Every PDF I attach to an email arrives as a zero-byte file. The original files open correctly before I attach them.
+grouped,holdout,HOLD028,Email,Access,A message to an external supplier bounced with a delivery status notification saying the mail system could not find a route. Other external recipients receive my email.
+grouped,holdout,HOLD029,Email,Collaboration,The mail client creates a second copy of every sent mesage in Sent Items. The recpient receives only one copy.
+grouped,holdout,HOLD030,Email,Printing,"My mailbox rules have stopped moving newsletters to the reading folder. Running the rule manualy works, but new incoming mail stays in the inobx."
+grouped,holdout,HOLD032,Hardware,Software,My external monitor has a crack across the panel after the stand tipped over. I need a replacement display.
+grouped,holdout,HOLD034,Hardware,Collaboration,The laptop fan makes a grinding noise even before the operating system starts. The sound is coming from the left vent.
+grouped,holdout,HOLD035,Hardware,Printing,The external backup drive clicks repeatedly and never spins up fully when powered. Please arrange a hardware inspection.
+grouped,holdout,HOLD037,Hardware,Printing,The wired mouse has a broken left button that stays pressed down. Another mouse works correctly in the same USB port.
+grouped,holdout,HOLD038,Hardware,Software,The battery no longer holds a charge: the laptop switches off immediately when its power adapter is unplugged.
+grouped,holdout,HOLD039,Hardware,Network,"The hinge on my laptpo is coming away from the lid, and I can see the screw mount lifting. Please arrange a repair."
+grouped,holdout,HOLD040,Hardware,Network,My USB barcode scannner has a snapped trigger. It powers on but the broken plastic button cannot be pressed.
+grouped,holdout,HOLD041,Network,VPN,"Everyone in the east office lost internet access at the same time. Devices still connect to the office Wi-Fi, but no public websites load."
+grouped,holdout,HOLD043,Network,Email,New devices on the staff wireless network never receive a DHCP lease. Devices that already have a lease are still online.
+grouped,holdout,HOLD045,Network,Access,All desks connected to the second-floor access switch have lost their LAN connection. The rest of the building is online.
+grouped,holdout,HOLD047,Network,Security,The staff wireless network is no longer visible anywhere in the training wing. Nearby guest and neighboring networks still appear in the device network list.
+grouped,holdout,HOLD059,Printing,Email,The office pritner keeps asking for legal paper when I send an A4 document. The document and tray are both set to A4.
+grouped,holdout,HOLD061,Security,Access,I received a message directing me to a lookalike sign-in page to prevent account closure. I did not enter anything; please review it as a suspected phishing attempt.
+grouped,holdout,HOLD062,Security,Software,Endpoint protection quarantined a file immediately after a download and named it as a trojan. Please investigate the alert before I do anything with the file.
+grouped,holdout,HOLD063,Security,Printing,A folder on my workstation now contains ransom notes and several documents have unfamiliar encrypted extensions. I am reporting a possible ransomware incident.
+grouped,holdout,HOLD064,Security,Network,The security dashboard reports that antivirus protection has been disabled on my workstation. I did not change it and cannot re-enable the service.
+grouped,holdout,HOLD065,Security,Printing,A browser extension I never installed is reading the contents of every page and inserting advertisements. Please investigate it as potentially unwanted software.
+grouped,holdout,HOLD066,Security,Access,I found an unknown forwarding rule in my mailbox that sends all messages to an outside address. I did not create this rule and suspect unauthorized access.
+grouped,holdout,HOLD067,Security,Printing,The endpoint agent blocked a script launched from a document and raised a malicious behavior alert. Please review the security event.
+grouped,holdout,HOLD068,Security,Access,An unfamiliar USB device was left plugged into a workstation in an unattended room. Nobody on the team recognizes it; please handle it as a security concern.
+grouped,holdout,HOLD069,Security,Hardware,My browser opened a fake virus warning demanding a payment and a support call. I suspect a malicous redirect and have not followed the instrucions.
+grouped,holdout,HOLD070,Security,Printing,The account audit shows successful logins overnight from a country where I have never been. Please investigate the suspicous activity and any unauthorised sessions.
+grouped,holdout,HOLD072,Software,Network,Please install the approved statistical analysis package on my workstation. It is missing from the current software catalog.
+grouped,holdout,HOLD076,Software,Collaboration,The database client cannot start because it says a required runtime library is missing. This began after the client was upgraded.
+grouped,holdout,HOLD078,Software,Security,The approved archive utility rejects every ZIP file as an unsupported format. Those archives open successfully with the operating system's built-in extractor.
+grouped,holdout,HOLD079,Software,Collaboration,The desktop timer app resets my saved preferences each time it restarts. Could you fix the applicaton so its settings are retained?

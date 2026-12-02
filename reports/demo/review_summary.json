@@ -1,0 +1,379 @@
+{
+  "created_at_utc": "2026-12-02T21:43:44.814439+00:00",
+  "status": "ready",
+  "config": {
+    "primary_seed": 42,
+    "n_splits": 4,
+    "target_accuracy": 0.9,
+    "min_accepted": 40,
+    "min_accepted_bases": 10,
+    "max_description_length": 5000,
+    "min_words": 3,
+    "policy_version": "incidentflow-review-v1",
+    "gate_parameters": {
+      "max_description_length": 5000,
+      "min_words": 3,
+      "min_letters": 6,
+      "min_ascii_letter_ratio": 0.8,
+      "fuzzy_cutoff": 0.85
+    },
+    "it_context_terms": [
+      "access",
+      "account",
+      "adapter",
+      "antivirus",
+      "app",
+      "application",
+      "audio",
+      "authentication",
+      "authenticator",
+      "backup",
+      "battery",
+      "bluetooth",
+      "browser",
+      "camera",
+      "certificate",
+      "chat",
+      "client",
+      "computer",
+      "connection",
+      "copier",
+      "credential",
+      "desktop",
+      "device",
+      "dhcp",
+      "disk",
+      "display",
+      "dns",
+      "dock",
+      "document",
+      "download",
+      "drive",
+      "email",
+      "ethernet",
+      "file",
+      "firewall",
+      "folder",
+      "hardware",
+      "headset",
+      "inbox",
+      "install",
+      "internet",
+      "keyboard",
+      "laptop",
+      "license",
+      "login",
+      "mail",
+      "mailbox",
+      "malware",
+      "meeting",
+      "memory",
+      "mfa",
+      "microphone",
+      "monitor",
+      "mouse",
+      "network",
+      "outbox",
+      "outlook",
+      "password",
+      "permission",
+      "phishing",
+      "port",
+      "print",
+      "printer",
+      "queue",
+      "ransomware",
+      "reboot",
+      "router",
+      "scan",
+      "scanner",
+      "screen",
+      "security",
+      "server",
+      "signin",
+      "software",
+      "speaker",
+      "spreadsheet",
+      "sync",
+      "teams",
+      "toner",
+      "tunnel",
+      "usb",
+      "video",
+      "vpn",
+      "webmail",
+      "wifi",
+      "windows",
+      "wireless",
+      "workstation"
+    ]
+  },
+  "inputs": {
+    "training": {
+      "path": "data/raw/incidentflow_starter_dataset.csv",
+      "sha256": "b1b42e23f928bb4ac045c36f0664bc165ab597752892218cd9d81323cf28a390"
+    },
+    "model": {
+      "path": "models/incident_classifier_selected.joblib",
+      "sha256": "59a025476ce7e48b056966a25b33f8e5d909775b71b0593847ba5630ab132d21"
+    },
+    "comparison": {
+      "path": "reports/comparison/metrics.json",
+      "sha256": "84ae67a4d01bcba41efcc3082cd7dbbd347b11f1c95a6a1fffe1aee848daeb55"
+    }
+  },
+  "protocol": {
+    "path": "data/evaluation/review_protocol_v1.json",
+    "sha256": "985dd9396069e0dd135bd5e7de98aae6478d64f4a8f6c7789ea197483cd4604f"
+  },
+  "model_id": "char_svc",
+  "training": {
+    "rows_read": 6000,
+    "rows_used": 4046,
+    "rows_removed": 1954
+  },
+  "folds": [
+    {
+      "fold": 1,
+      "n_train": 3050,
+      "n_validation": 996,
+      "train_groups": 54,
+      "validation_groups": 18,
+      "text_base_overlap": 0,
+      "exact_text_overlap": 0,
+      "train_class_counts": {
+        "Access": 328,
+        "Collaboration": 327,
+        "Email": 340,
+        "Hardware": 362,
+        "Network": 333,
+        "Printing": 331,
+        "Security": 356,
+        "Software": 331,
+        "VPN": 342
+      },
+      "validation_class_counts": {
+        "Access": 120,
+        "Collaboration": 83,
+        "Email": 116,
+        "Hardware": 109,
+        "Network": 114,
+        "Printing": 118,
+        "Security": 103,
+        "Software": 113,
+        "VPN": 120
+      }
+    },
+    {
+      "fold": 2,
+      "n_train": 3037,
+      "n_validation": 1009,
+      "train_groups": 54,
+      "validation_groups": 18,
+      "text_base_overlap": 0,
+      "exact_text_overlap": 0,
+      "train_class_counts": {
+        "Access": 341,
+        "Collaboration": 305,
+        "Email": 347,
+        "Hardware": 347,
+        "Network": 326,
+        "Printing": 340,
+        "Security": 334,
+        "Software": 342,
+        "VPN": 355
+      },
+      "validation_class_counts": {
+        "Access": 107,
+        "Collaboration": 105,
+        "Email": 109,
+        "Hardware": 124,
+        "Network": 121,
+        "Printing": 109,
+        "Security": 125,
+        "Software": 102,
+        "VPN": 107
+      }
+    },
+    {
+      "fold": 3,
+      "n_train": 3056,
+      "n_validation": 990,
+      "train_groups": 54,
+      "validation_groups": 18,
+      "text_base_overlap": 0,
+      "exact_text_overlap": 0,
+      "train_class_counts": {
+        "Access": 342,
+        "Collaboration": 302,
+        "Email": 353,
+        "Hardware": 355,
+        "Network": 345,
+        "Printing": 342,
+        "Security": 337,
+        "Software": 335,
+        "VPN": 345
+      },
+      "validation_class_counts": {
+        "Access": 106,
+        "Collaboration": 108,
+        "Email": 103,
+        "Hardware": 116,
+        "Network": 102,
+        "Printing": 107,
+        "Security": 122,
+        "Software": 109,
+        "VPN": 117
+      }
+    },
+    {
+      "fold": 4,
+      "n_train": 2995,
+      "n_validation": 1051,
+      "train_groups": 54,
+      "validation_groups": 18,
+      "text_base_overlap": 0,
+      "exact_text_overlap": 0,
+      "train_class_counts": {
+        "Access": 333,
+        "Collaboration": 296,
+        "Email": 328,
+        "Hardware": 349,
+        "Network": 337,
+        "Printing": 334,
+        "Security": 350,
+        "Software": 324,
+        "VPN": 344
+      },
+      "validation_class_counts": {
+        "Access": 115,
+        "Collaboration": 114,
+        "Email": 128,
+        "Hardware": 122,
+        "Network": 110,
+        "Printing": 115,
+        "Security": 109,
+        "Software": 120,
+        "VPN": 118
+      }
+    }
+  ],
+  "selection": {
+    "auto_recommendation_enabled": true,
+    "margin_threshold": 0.6704671785022678,
+    "accepted_rows": 1174,
+    "accepted_distinct_bases": 31,
+    "accepted_accuracy": 0.9003407155025553,
+    "coverage_total": 0.2901631240731587,
+    "coverage_eligible": 0.30017898235745333,
+    "eligible_rows": 3911,
+    "total_rows": 4046
+  },
+  "per_class": [
+    {
+      "category": "Access",
+      "rows": 448,
+      "eligible_rows": 448,
+      "accepted_rows": 81,
+      "accepted_distinct_bases": 2,
+      "accepted_accuracy": 0.3950617283950617,
+      "coverage_total": 0.18080357142857142
+    },
+    {
+      "category": "Collaboration",
+      "rows": 410,
+      "eligible_rows": 410,
+      "accepted_rows": 147,
+      "accepted_distinct_bases": 4,
+      "accepted_accuracy": 1.0,
+      "coverage_total": 0.35853658536585364
+    },
+    {
+      "category": "Email",
+      "rows": 456,
+      "eligible_rows": 381,
+      "accepted_rows": 161,
+      "accepted_distinct_bases": 3,
+      "accepted_accuracy": 1.0,
+      "coverage_total": 0.3530701754385965
+    },
+    {
+      "category": "Hardware",
+      "rows": 471,
+      "eligible_rows": 471,
+      "accepted_rows": 113,
+      "accepted_distinct_bases": 3,
+      "accepted_accuracy": 0.9203539823008849,
+      "coverage_total": 0.23991507430997877
+    },
+    {
+      "category": "Network",
+      "rows": 447,
+      "eligible_rows": 447,
+      "accepted_rows": 134,
+      "accepted_distinct_bases": 4,
+      "accepted_accuracy": 1.0,
+      "coverage_total": 0.29977628635346754
+    },
+    {
+      "category": "Printing",
+      "rows": 449,
+      "eligible_rows": 421,
+      "accepted_rows": 188,
+      "accepted_distinct_bases": 4,
+      "accepted_accuracy": 1.0,
+      "coverage_total": 0.41870824053452116
+    },
+    {
+      "category": "Security",
+      "rows": 459,
+      "eligible_rows": 459,
+      "accepted_rows": 166,
+      "accepted_distinct_bases": 3,
+      "accepted_accuracy": 1.0,
+      "coverage_total": 0.3616557734204793
+    },
+    {
+      "category": "Software",
+      "rows": 444,
+      "eligible_rows": 412,
+      "accepted_rows": 110,
+      "accepted_distinct_bases": 5,
+      "accepted_accuracy": 0.4636363636363636,
+      "coverage_total": 0.24774774774774774
+    },
+    {
+      "category": "VPN",
+      "rows": 462,
+      "eligible_rows": 462,
+      "accepted_rows": 74,
+      "accepted_distinct_bases": 3,
+      "accepted_accuracy": 1.0,
+      "coverage_total": 0.16017316017316016
+    }
+  ],
+  "environment": {
+    "python": "3.13.1",
+    "packages": {
+      "numpy": "2.5.5",
+      "pandas": "3.1.1",
+      "scikit-learn": "1.9.1",
+      "joblib": "1.6.0"
+    }
+  },
+  "artifacts": {
+    "policy": "models/incident_review_policy.json",
+    "metadata": "models/incident_model_metadata.json",
+    "validation": "reports/demo/review_validation.csv",
+    "thresholds": "reports/demo/review_thresholds.csv",
+    "summary": "reports/demo/review_summary.json"
+  },
+  "limitations": [
+    "The score gap is not a calibrated probability of correctness.",
+    "The threshold was selected on these same source-only OOF observations; selective accuracy is descriptive, not an unbiased test estimate.",
+    "Source rows contain repeated variants of few bases. Minimum accepted base support does not establish semantic independence.",
+    "The full-data model can have differently scaled margins from fold-fitted models; coverage may shift at serving time.",
+    "The input language/context rules are heuristics, not language detection or an OOD detector; rejection of every unrelated request is not guaranteed.",
+    "No heldout v1/v2 descriptions or predictions were used to select this threshold."
+  ]
+}

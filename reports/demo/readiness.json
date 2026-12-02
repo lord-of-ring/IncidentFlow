@@ -1,0 +1,104 @@
+{
+  "checked_at": "2026-12-03T01:01:27.314957+03:00",
+  "stage": 4,
+  "status": "passed",
+  "unit_tests_main_environment": 52,
+  "clean_install": {
+    "python": "3.13.1",
+    "prefix": "D:\\projects\\incident_flow\\IncidentFlow\\.venv\\checks\\clean_install_env",
+    "locked_packages": 126,
+    "mismatches": [],
+    "package": "D:\\projects\\incident_flow\\IncidentFlow\\src\\incidentflow\\__init__.py"
+  },
+  "frozen_artifacts_checked": 51,
+  "changed_frozen_artifacts": [],
+  "model_version": "char_svc-v2-59a02547",
+  "review_profile": {
+    "auto_recommendation_enabled": true,
+    "margin_threshold": 0.6704671785022678,
+    "accepted_rows": 1174,
+    "accepted_distinct_bases": 31,
+    "accepted_accuracy": 0.9003407155025553,
+    "coverage_total": 0.2901631240731587,
+    "coverage_eligible": 0.30017898235745333,
+    "eligible_rows": 3911,
+    "total_rows": 4046
+  },
+  "source_oof_rows": 4046,
+  "source_oof_bases": 72,
+  "runtime_smoke": {
+    "vpn": {
+      "status": "recommended",
+      "category": "VPN",
+      "assignment_group": "Remote Access",
+      "review_reasons": []
+    },
+    "printing": {
+      "status": "recommended",
+      "category": "Printing",
+      "assignment_group": "Workplace Support",
+      "review_reasons": []
+    },
+    "vague": {
+      "status": "needs_review",
+      "category": null,
+      "assignment_group": "Service Desk",
+      "review_reasons": [
+        {
+          "code": "no_it_context",
+          "message": "Не удалось выделить IT-контекст. Уточните сервис или устройство либо передайте обращение оператору."
+        }
+      ]
+    },
+    "unrelated": {
+      "status": "needs_review",
+      "category": null,
+      "assignment_group": "Service Desk",
+      "review_reasons": [
+        {
+          "code": "no_it_context",
+          "message": "Не удалось выделить IT-контекст. Уточните сервис или устройство либо передайте обращение оператору."
+        }
+      ]
+    },
+    "russian": {
+      "status": "needs_review",
+      "category": null,
+      "assignment_group": "Service Desk",
+      "review_reasons": [
+        {
+          "code": "insufficient_text",
+          "message": "Добавьте подробности: какой сервис или устройство не работает и что происходит."
+        },
+        {
+          "code": "unsupported_language",
+          "message": "Модель обучена на английских описаниях. Опишите проблему на английском или передайте её оператору."
+        },
+        {
+          "code": "no_it_context",
+          "message": "Не удалось выделить IT-контекст. Уточните сервис или устройство либо передайте обращение оператору."
+        }
+      ]
+    }
+  },
+  "real_model_app_test": "passed: example, analyze, manual review, clear, local JSON control",
+  "real_model_cli": "passed: selected model and manual review",
+  "browser_qa": {
+    "status": "passed",
+    "browser": "Microsoft Edge",
+    "scenarios": [
+      "VPN recommendation: Remote Access",
+      "Printing recommendation: Workplace Support",
+      "Explicit manual review: Service Desk",
+      "Vague description: Service Desk",
+      "Clear removes prior result",
+      "Empty input warning"
+    ],
+    "local_url": "http://127.0.0.1:8501"
+  },
+  "limitations": [
+    "Synthetic English data; no real-ticket quality estimate.",
+    "Threshold-selection accuracy is descriptive on its own selection observations.",
+    "Context/language gates and margins do not guarantee detection of every wrong or unrelated request."
+  ]
+}

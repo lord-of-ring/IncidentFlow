@@ -1,0 +1,12 @@
+{
+    "python.defaultInterpreterPath": "${workspaceFolder}/.venv/Scripts/python.exe",
+    "python.terminal.activateEnvironment": true,
+    "jupyter.notebookFileRoot": "${workspaceFolder}",
+    "terminal.integrated.profiles.windows": {
+        "IncidentFlow PowerShell": {
+            "path": "${env:WINDIR}/System32/WindowsPowerShell/v1.0/powershell.exe",
+            "args": ["-NoLogo", "-ExecutionPolicy", "RemoteSigned"]
+        }
+    },
+    "terminal.integrated.defaultProfile.windows": "IncidentFlow PowerShell"
+}

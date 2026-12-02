@@ -5,17 +5,28 @@ import json
 from pathlib import Path
 
 import joblib
-import pandas as pd
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import accuracy_score, classification_report, f1_score
 from sklearn.model_selection import train_test_split
 from sklearn.pipeline import Pipeline
 
+from .data import load_training_data
+
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
 DEFAULT_DATA_PATH = PROJECT_ROOT / "data/raw/incidentflow_starter_dataset.csv"
 DEFAULT_MODEL_PATH = PROJECT_ROOT / "models/incident_classifier.joblib"
+
+
+def build_pipeline(random_state: int = 42) -> Pipeline:
+    """Use one fixed classifier configuration for training and evaluation."""
+    return Pipeline(
+        [
+            ("tfidf", TfidfVectorizer(ngram_range=(1, 2))),
+            ("classifier", LogisticRegression(max_iter=1000, random_state=random_state)),
+        ]
+    )
 
 
 def train_model(
@@ -27,25 +38,7 @@ def train_model(
     if not 0 < test_size < 1:
         raise ValueError("test_size must be between 0 and 1.")
 
-    data = pd.read_csv(data_path)
-    rows_read = len(data)
-    required_columns = {"description", "category"}
-    missing = required_columns - set(data.columns)
-    if missing:
-        raise ValueError(f"CSV is missing columns: {', '.join(sorted(missing))}")
-
-    data = data[["description", "category"]].dropna().copy()
-    for column in ("description", "category"):
-        data[column] = data[column].astype(str).str.strip()
-    data = data.loc[(data["description"] != "") & (data["category"] != "")]
-    if data.groupby("description")["category"].nunique().gt(1).any():
-        raise ValueError("The same description has conflicting categories in the CSV.")
-
-    # Identical descriptions must not occur on both sides of the evaluation split.
-    data = data.drop_duplicates(subset="description")
-    counts = data["category"].value_counts()
-    if len(counts) < 2 or counts.min() < 2:
-        raise ValueError("Training needs at least two categories with two unique texts each.")
+    data, cleaning = load_training_data(data_path)
 
     x_train, x_test, y_train, y_test = train_test_split(
         data["description"],
@@ -54,12 +47,7 @@ def train_model(
         random_state=random_state,
         stratify=data["category"],
     )
-    model = Pipeline(
-        [
-            ("tfidf", TfidfVectorizer(ngram_range=(1, 2))),
-            ("classifier", LogisticRegression(max_iter=1000, random_state=random_state)),
-        ]
-    )
+    model = build_pipeline(random_state)
     model.fit(x_train, y_train)
     predicted = model.predict(x_test)
     metrics = {
@@ -68,7 +56,7 @@ def train_model(
         "classification_report": classification_report(
             y_test, predicted, output_dict=True, zero_division=0
         ),
-        "rows_read": rows_read,
+        "rows_read": cleaning["rows_read"],
         "rows_used": len(data),
         "train_rows": len(x_train),
         "test_rows": len(x_test),

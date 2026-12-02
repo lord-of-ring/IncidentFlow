@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "model_id": "char_svc",
+  "model_name": "Символьный TF-IDF + LinearSVC",
+  "model_version": "char_svc-v2-59a02547",
+  "model_sha256": "59a025476ce7e48b056966a25b33f8e5d909775b71b0593847ba5630ab132d21",
+  "training_rows": 4046,
+  "classes": [
+    "Access",
+    "Collaboration",
+    "Email",
+    "Hardware",
+    "Network",
+    "Printing",
+    "Security",
+    "Software",
+    "VPN"
+  ],
+  "training_source": "synthetic_incidentflow_v1",
+  "training_source_sha256": "b1b42e23f928bb4ac045c36f0664bc165ab597752892218cd9d81323cf28a390",
+  "comparison_report_sha256": "84ae67a4d01bcba41efcc3082cd7dbbd347b11f1c95a6a1fffe1aee848daeb55",
+  "created_at_utc": "2026-12-02T21:43:44.814439+00:00",
+  "benchmark": {
+    "n": 90,
+    "accuracy": 0.8444444444444444,
+    "f1_macro": 0.8470553488097347,
+    "note": "Контрольный синтетический набор v2: метрики исходной классификации до фильтра ручной проверки."
+  }
+}

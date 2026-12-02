@@ -1,0 +1,5 @@
+# Preserve bytes used by frozen experiment SHA-256 checks on every platform.
+/data/** -text
+/reports/** -text
+/models/*.json -text
+/notebooks/*.ipynb -text

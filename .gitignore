@@ -4,12 +4,16 @@
 # Python
 __pycache__/
 *.py[cod]
+*.egg-info/
 
 # Jupyter
 .ipynb_checkpoints/
 
 # IDE
-.vscode/
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/tasks.json
 
 # Environment variables
 .env

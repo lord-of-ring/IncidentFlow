@@ -1,0 +1,81 @@
+{
+  "protocol_version": "incidentflow_evaluation_v1",
+  "frozen_at": "2026-12-02T23:23:28.719264+03:00",
+  "primary_seed": 42,
+  "sensitivity_seeds": [
+    7,
+    21,
+    42,
+    84,
+    123
+  ],
+  "test_size": 0.2,
+  "primary_model": "grouped",
+  "data_files": {
+    "training": {
+      "path": "data/raw/incidentflow_starter_dataset.csv",
+      "sha256": "b1b42e23f928bb4ac045c36f0664bc165ab597752892218cd9d81323cf28a390"
+    },
+    "holdout": {
+      "path": "data/evaluation/incidentflow_holdout_v1.csv",
+      "sha256": "9bc77773f9dbf06e253c68ebe1b4b979eb25fb9b491964572cf5b25c6008c49a"
+    },
+    "diagnostics": {
+      "path": "data/evaluation/incidentflow_diagnostics_v1.csv",
+      "sha256": "c958fd003ec69f5b2e3951881fb692985b727765df08c24f75c2d63574a11619"
+    }
+  },
+  "architecture": {
+    "vectorizer": "TfidfVectorizer",
+    "ngram_range": [
+      1,
+      2
+    ],
+    "classifier": "LogisticRegression",
+    "max_iter": 1000,
+    "parameter_tuning": false
+  },
+  "group_definition": "EDA v1: remove seven known prefixes, keep before first period-space, remove five known trailing phrases; heuristic for synthetic_incidentflow_v1 only.",
+  "label_guide": {
+    "Access": "Accounts, passwords, MFA and permissions; credential administration without evidence of intrusion.",
+    "Collaboration": "Work chats, online meetings and real-time shared-work clients.",
+    "Email": "Mail delivery, mailbox content and storage, mail attachments and synchronization.",
+    "Hardware": "Physical workstation devices and peripherals except printing devices.",
+    "Network": "Office LAN, Wi-Fi, DNS, DHCP and general connectivity; excludes VPN tunnels.",
+    "Printing": "Printers, print queues, copier and multifunction-printer scanning.",
+    "Security": "Threats, phishing, malware and suspicious unauthorized activity.",
+    "Software": "Installation, licensing and runtime failures of applications outside the specialized categories.",
+    "VPN": "Corporate remote-access tunnel, VPN client, virtual adapter and routes through the tunnel."
+  },
+  "holdout": {
+    "rows": 90,
+    "rows_per_category": 10,
+    "clean_per_category": 8,
+    "typo_per_category": 2,
+    "typo_relationship": "Separate scenarios, not corrupted duplicates of clean cases.",
+    "author": "AI assistant, blind to the source CSV, fitted model, predictions and metrics.",
+    "label_review": "Independent assistant reviewed all 90 labels before any predictions. All labels accepted without changes.",
+    "external_real_world_dataset": false
+  },
+  "diagnostics": {
+    "ambiguous": 9,
+    "out_of_domain": 9,
+    "included_in_accuracy_or_f1": false
+  },
+  "evaluation_rules": [
+    "Same fixed architecture and parameters in both regimes; TF-IDF fits on each train partition only.",
+    "Main grouped seed42 is predeclared; all five sensitivity seeds are reported; no best-seed selection.",
+    "Sensitivity evaluates internal grouped tests only, not the holdout.",
+    "Random and grouped internal test sets differ. Their score gap is not a paired causal estimate of leakage.",
+    "Both main models are compared on the same frozen holdout.",
+    "No label changes, hyperparameter selection or confidence-threshold tuning after viewing holdout predictions.",
+    "Ambiguous and out-of-domain diagnostics have no aggregate classification accuracy.",
+    "After inspection, holdout v1 is a viewed test; adapting to its errors requires a new independent final check."
+  ],
+  "limitations": [
+    "All source and control data are synthetic; results do not estimate operational quality.",
+    "Text-base grouping does not prove semantic independence.",
+    "The balanced 90-case assistant-authored holdout is small and not representative of a production distribution.",
+    "Raw logistic-regression probabilities are not calibrated correctness probabilities."
+  ]
+}

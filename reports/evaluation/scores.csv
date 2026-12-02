@@ -1,0 +1,5 @@
+regime,dataset,n,accuracy,f1_macro
+random,internal,810,1.0,1.0
+random,holdout,90,0.7,0.6934060622376682
+grouped,internal,820,0.48292682926829267,0.453696387866673
+grouped,holdout,90,0.5666666666666667,0.5448707238180922

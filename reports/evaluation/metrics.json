@@ -1,0 +1,1682 @@
+{
+  "created_at_utc": "2026-12-02T20:27:14.870870+00:00",
+  "inputs_frozen_before_fit_at_utc": "2026-12-02T20:27:11.675219+00:00",
+  "config": {
+    "labels": [
+      "Access",
+      "Collaboration",
+      "Email",
+      "Hardware",
+      "Network",
+      "Printing",
+      "Security",
+      "Software",
+      "VPN"
+    ],
+    "primary_seed": 42,
+    "sensitivity_seeds": [
+      7,
+      21,
+      42,
+      84,
+      123
+    ],
+    "test_size": 0.2,
+    "algorithm": "TF-IDF (1, 2) + LogisticRegression",
+    "pipeline_params": {
+      "tfidf": {
+        "analyzer": "word",
+        "binary": false,
+        "decode_error": "strict",
+        "dtype": "<class 'numpy.float64'>",
+        "encoding": "utf-8",
+        "input": "content",
+        "lowercase": true,
+        "max_df": 1.0,
+        "max_features": null,
+        "min_df": 1,
+        "ngram_range": [
+          1,
+          2
+        ],
+        "norm": "l2",
+        "preprocessor": null,
+        "smooth_idf": true,
+        "stop_words": null,
+        "strip_accents": null,
+        "sublinear_tf": false,
+        "token_pattern": "(?u)\\b\\w\\w+\\b",
+        "tokenizer": null,
+        "use_idf": true,
+        "vocabulary": null
+      },
+      "classifier": {
+        "C": 1.0,
+        "class_weight": null,
+        "dual": false,
+        "fit_intercept": true,
+        "intercept_scaling": 1,
+        "l1_ratio": 0.0,
+        "max_iter": 1000,
+        "n_jobs": null,
+        "penalty": "deprecated",
+        "random_state": 42,
+        "solver": "lbfgs",
+        "tol": 0.0001,
+        "verbose": 0,
+        "warm_start": false
+      }
+    },
+    "grouping_rule": "synthetic_incidentflow_v1 wrappers; EDA extract_text_base, version 1",
+    "group_split_policy": "stratified train_test_split on one row per text base; all variants stay together",
+    "model_selection": "fixed primary seed; no hyperparameter or threshold tuning; other seeds are descriptive",
+    "holdout_role": "same frozen cases scored once per predeclared primary model; excluded from fitting and seed selection"
+  },
+  "environment": {
+    "python": "3.13.1",
+    "packages": {
+      "numpy": "2.5.5",
+      "pandas": "3.1.1",
+      "scikit-learn": "1.9.1",
+      "joblib": "1.6.0"
+    }
+  },
+  "data": {
+    "inputs": {
+      "training": {
+        "path": "data/raw/incidentflow_starter_dataset.csv",
+        "sha256": "b1b42e23f928bb4ac045c36f0664bc165ab597752892218cd9d81323cf28a390"
+      },
+      "holdout": {
+        "path": "data/evaluation/incidentflow_holdout_v1.csv",
+        "sha256": "9bc77773f9dbf06e253c68ebe1b4b979eb25fb9b491964572cf5b25c6008c49a"
+      },
+      "diagnostics": {
+        "path": "data/evaluation/incidentflow_diagnostics_v1.csv",
+        "sha256": "c958fd003ec69f5b2e3951881fb692985b727765df08c24f75c2d63574a11619"
+      }
+    },
+    "protocol": {
+      "applied": true,
+      "path": "data/evaluation/protocol_v1.json",
+      "sha256": "eb290884cc2da3da03a01b285ace7f1adbac35bbd505b87ff4a2ed6f78ae3575",
+      "configuration_matches": true,
+      "registered_config": {
+        "primary_seed": 42,
+        "test_size": 0.2,
+        "sensitivity_seeds": [
+          7,
+          21,
+          42,
+          84,
+          123
+        ]
+      }
+    },
+    "rows_read": 6000,
+    "rows_used": 4046,
+    "text_bases": 72,
+    "training_sources": [
+      "synthetic_incidentflow_v1"
+    ],
+    "holdout_sources": [
+      "assistant_authored_incidentflow_holdout_v1"
+    ],
+    "diagnostic_sources": [
+      "assistant_authored_incidentflow_diagnostics_v1"
+    ],
+    "validation": {
+      "normalized_exact_overlaps": 0,
+      "holdout_text_base_overlap": 0,
+      "holdout_rows": 90,
+      "diagnostic_rows": 18,
+      "holdout_class_counts": {
+        "Access": 10,
+        "Collaboration": 10,
+        "Email": 10,
+        "Hardware": 10,
+        "Network": 10,
+        "Printing": 10,
+        "Security": 10,
+        "Software": 10,
+        "VPN": 10
+      },
+      "holdout_kind_counts": {
+        "clean": 72,
+        "typo": 18
+      },
+      "diagnostic_kind_counts": {
+        "ambiguous": 9,
+        "out_of_domain": 9
+      }
+    }
+  },
+  "splits": {
+    "random": {
+      "strategy": "random",
+      "random_state": 42,
+      "requested_test_size": 0.2,
+      "test_size_unit": "rows",
+      "train_rows": 3236,
+      "test_rows": 810,
+      "test_row_fraction": 0.20019772614928324,
+      "train_groups": 72,
+      "test_groups": 72,
+      "exact_text_overlap": 0,
+      "text_base_overlap": 72,
+      "test_rows_with_seen_base": 810,
+      "train_class_counts": {
+        "Access": 358,
+        "Collaboration": 328,
+        "Email": 365,
+        "Hardware": 377,
+        "Network": 358,
+        "Printing": 359,
+        "Security": 367,
+        "Software": 355,
+        "VPN": 369
+      },
+      "test_class_counts": {
+        "Access": 90,
+        "Collaboration": 82,
+        "Email": 91,
+        "Hardware": 94,
+        "Network": 89,
+        "Printing": 90,
+        "Security": 92,
+        "Software": 89,
+        "VPN": 93
+      }
+    },
+    "grouped": {
+      "strategy": "grouped",
+      "random_state": 42,
+      "requested_test_size": 0.2,
+      "test_size_unit": "text_bases",
+      "train_rows": 3226,
+      "test_rows": 820,
+      "test_row_fraction": 0.20266930301532377,
+      "train_groups": 57,
+      "test_groups": 15,
+      "exact_text_overlap": 0,
+      "text_base_overlap": 0,
+      "test_rows_with_seen_base": 0,
+      "train_class_counts": {
+        "Access": 348,
+        "Collaboration": 371,
+        "Email": 335,
+        "Hardware": 354,
+        "Network": 351,
+        "Printing": 391,
+        "Security": 338,
+        "Software": 395,
+        "VPN": 343
+      },
+      "test_class_counts": {
+        "Access": 100,
+        "Collaboration": 39,
+        "Email": 121,
+        "Hardware": 117,
+        "Network": 96,
+        "Printing": 58,
+        "Security": 121,
+        "Software": 49,
+        "VPN": 119
+      }
+    }
+  },
+  "results": {
+    "random": {
+      "internal": {
+        "n": 810,
+        "accuracy": 1.0,
+        "f1_macro": 1.0,
+        "classification_report": {
+          "Access": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 90.0
+          },
+          "Collaboration": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 82.0
+          },
+          "Email": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 91.0
+          },
+          "Hardware": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 94.0
+          },
+          "Network": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 89.0
+          },
+          "Printing": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 90.0
+          },
+          "Security": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 92.0
+          },
+          "Software": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 89.0
+          },
+          "VPN": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 93.0
+          },
+          "accuracy": 1.0,
+          "macro avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 810.0
+          },
+          "weighted avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 810.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            90,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            82,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            91,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            94,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            89,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            90,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            92,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            89,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            93
+          ]
+        ]
+      },
+      "holdout": {
+        "n": 90,
+        "accuracy": 0.7,
+        "f1_macro": 0.6934060622376682,
+        "classification_report": {
+          "Access": {
+            "precision": 0.6666666666666666,
+            "recall": 0.6,
+            "f1-score": 0.631578947368421,
+            "support": 10.0
+          },
+          "Collaboration": {
+            "precision": 0.6363636363636364,
+            "recall": 0.7,
+            "f1-score": 0.6666666666666666,
+            "support": 10.0
+          },
+          "Email": {
+            "precision": 0.5384615384615384,
+            "recall": 0.7,
+            "f1-score": 0.6086956521739131,
+            "support": 10.0
+          },
+          "Hardware": {
+            "precision": 0.8,
+            "recall": 0.4,
+            "f1-score": 0.5333333333333333,
+            "support": 10.0
+          },
+          "Network": {
+            "precision": 0.75,
+            "recall": 0.9,
+            "f1-score": 0.8181818181818182,
+            "support": 10.0
+          },
+          "Printing": {
+            "precision": 0.6428571428571429,
+            "recall": 0.9,
+            "f1-score": 0.75,
+            "support": 10.0
+          },
+          "Security": {
+            "precision": 0.5555555555555556,
+            "recall": 0.5,
+            "f1-score": 0.5263157894736842,
+            "support": 10.0
+          },
+          "Software": {
+            "precision": 0.8571428571428571,
+            "recall": 0.6,
+            "f1-score": 0.7058823529411765,
+            "support": 10.0
+          },
+          "VPN": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 10.0
+          },
+          "accuracy": 0.7,
+          "macro avg": {
+            "precision": 0.716338599671933,
+            "recall": 0.7000000000000001,
+            "f1-score": 0.6934060622376682,
+            "support": 90.0
+          },
+          "weighted avg": {
+            "precision": 0.7163385996719329,
+            "recall": 0.7,
+            "f1-score": 0.6934060622376682,
+            "support": 90.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            6,
+            0,
+            1,
+            0,
+            1,
+            0,
+            2,
+            0,
+            0
+          ],
+          [
+            1,
+            7,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            7,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            4,
+            1,
+            2,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            9,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            9,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            1,
+            0,
+            2,
+            5,
+            0,
+            0
+          ],
+          [
+            1,
+            2,
+            0,
+            0,
+            1,
+            0,
+            0,
+            6,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            10
+          ]
+        ]
+      },
+      "holdout_by_kind": {
+        "clean": {
+          "n": 72,
+          "accuracy": 0.7638888888888888,
+          "f1_macro": 0.756198775806619,
+          "classification_report": {
+            "Access": {
+              "precision": 0.7142857142857143,
+              "recall": 0.625,
+              "f1-score": 0.6666666666666666,
+              "support": 8.0
+            },
+            "Collaboration": {
+              "precision": 0.7777777777777778,
+              "recall": 0.875,
+              "f1-score": 0.8235294117647058,
+              "support": 8.0
+            },
+            "Email": {
+              "precision": 0.7,
+              "recall": 0.875,
+              "f1-score": 0.7777777777777778,
+              "support": 8.0
+            },
+            "Hardware": {
+              "precision": 1.0,
+              "recall": 0.5,
+              "f1-score": 0.6666666666666666,
+              "support": 8.0
+            },
+            "Network": {
+              "precision": 0.7777777777777778,
+              "recall": 0.875,
+              "f1-score": 0.8235294117647058,
+              "support": 8.0
+            },
+            "Printing": {
+              "precision": 0.6666666666666666,
+              "recall": 1.0,
+              "f1-score": 0.8,
+              "support": 8.0
+            },
+            "Security": {
+              "precision": 0.5714285714285714,
+              "recall": 0.5,
+              "f1-score": 0.5333333333333333,
+              "support": 8.0
+            },
+            "Software": {
+              "precision": 0.8333333333333334,
+              "recall": 0.625,
+              "f1-score": 0.7142857142857143,
+              "support": 8.0
+            },
+            "VPN": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1-score": 1.0,
+              "support": 8.0
+            },
+            "accuracy": 0.7638888888888888,
+            "macro avg": {
+              "precision": 0.782363315696649,
+              "recall": 0.7638888888888888,
+              "f1-score": 0.756198775806619,
+              "support": 72.0
+            },
+            "weighted avg": {
+              "precision": 0.782363315696649,
+              "recall": 0.7638888888888888,
+              "f1-score": 0.756198775806619,
+              "support": 72.0
+            }
+          },
+          "confusion_matrix": [
+            [
+              5,
+              0,
+              1,
+              0,
+              1,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              7,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              7,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              4,
+              0,
+              2,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              7,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              8,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1,
+              0,
+              0,
+              2,
+              4,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              0,
+              0,
+              1,
+              0,
+              0,
+              5,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              8
+            ]
+          ]
+        },
+        "typo": {
+          "n": 18,
+          "accuracy": 0.4444444444444444,
+          "f1_macro": 0.44074074074074077,
+          "classification_report": {
+            "Access": {
+              "precision": 0.5,
+              "recall": 0.5,
+              "f1-score": 0.5,
+              "support": 2.0
+            },
+            "Collaboration": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 2.0
+            },
+            "Email": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 2.0
+            },
+            "Hardware": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 2.0
+            },
+            "Network": {
+              "precision": 0.6666666666666666,
+              "recall": 1.0,
+              "f1-score": 0.8,
+              "support": 2.0
+            },
+            "Printing": {
+              "precision": 0.5,
+              "recall": 0.5,
+              "f1-score": 0.5,
+              "support": 2.0
+            },
+            "Security": {
+              "precision": 0.5,
+              "recall": 0.5,
+              "f1-score": 0.5,
+              "support": 2.0
+            },
+            "Software": {
+              "precision": 1.0,
+              "recall": 0.5,
+              "f1-score": 0.6666666666666666,
+              "support": 2.0
+            },
+            "VPN": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1-score": 1.0,
+              "support": 2.0
+            },
+            "accuracy": 0.4444444444444444,
+            "macro avg": {
+              "precision": 0.4629629629629629,
+              "recall": 0.4444444444444444,
+              "f1-score": 0.44074074074074077,
+              "support": 18.0
+            },
+            "weighted avg": {
+              "precision": 0.4629629629629629,
+              "recall": 0.4444444444444444,
+              "f1-score": 0.44074074074074077,
+              "support": 18.0
+            }
+          },
+          "confusion_matrix": [
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2
+            ]
+          ]
+        }
+      }
+    },
+    "grouped": {
+      "internal": {
+        "n": 820,
+        "accuracy": 0.48292682926829267,
+        "f1_macro": 0.453696387866673,
+        "classification_report": {
+          "Access": {
+            "precision": 0.2742857142857143,
+            "recall": 0.48,
+            "f1-score": 0.3490909090909091,
+            "support": 100.0
+          },
+          "Collaboration": {
+            "precision": 0.96875,
+            "recall": 0.7948717948717948,
+            "f1-score": 0.8732394366197183,
+            "support": 39.0
+          },
+          "Email": {
+            "precision": 1.0,
+            "recall": 0.2975206611570248,
+            "f1-score": 0.4585987261146497,
+            "support": 121.0
+          },
+          "Hardware": {
+            "precision": 0.6129032258064516,
+            "recall": 0.48717948717948717,
+            "f1-score": 0.5428571428571428,
+            "support": 117.0
+          },
+          "Network": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 96.0
+          },
+          "Printing": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 58.0
+          },
+          "Security": {
+            "precision": 0.4785714285714286,
+            "recall": 0.5537190082644629,
+            "f1-score": 0.5134099616858238,
+            "support": 121.0
+          },
+          "Software": {
+            "precision": 0.42,
+            "recall": 0.8571428571428571,
+            "f1-score": 0.5637583892617449,
+            "support": 49.0
+          },
+          "VPN": {
+            "precision": 0.6571428571428571,
+            "recall": 0.9663865546218487,
+            "f1-score": 0.782312925170068,
+            "support": 119.0
+          },
+          "accuracy": 0.48292682926829267,
+          "macro avg": {
+            "precision": 0.49018369175627247,
+            "recall": 0.49298004035971954,
+            "f1-score": 0.453696387866673,
+            "support": 820.0
+          },
+          "weighted avg": {
+            "precision": 0.5056178557378891,
+            "recall": 0.48292682926829267,
+            "f1-score": 0.4522099573713006,
+            "support": 820.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            48,
+            0,
+            0,
+            0,
+            0,
+            0,
+            52,
+            0,
+            0
+          ],
+          [
+            0,
+            31,
+            0,
+            8,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            25,
+            1,
+            36,
+            0,
+            0,
+            25,
+            21,
+            11,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            57,
+            11,
+            25,
+            0,
+            24,
+            0
+          ],
+          [
+            95,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            58
+          ],
+          [
+            0,
+            0,
+            0,
+            25,
+            0,
+            8,
+            67,
+            21,
+            0
+          ],
+          [
+            7,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            42,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            3,
+            0,
+            0,
+            0,
+            1,
+            115
+          ]
+        ]
+      },
+      "holdout": {
+        "n": 90,
+        "accuracy": 0.5666666666666667,
+        "f1_macro": 0.5448707238180922,
+        "classification_report": {
+          "Access": {
+            "precision": 0.4444444444444444,
+            "recall": 0.4,
+            "f1-score": 0.42105263157894735,
+            "support": 10.0
+          },
+          "Collaboration": {
+            "precision": 0.6363636363636364,
+            "recall": 0.7,
+            "f1-score": 0.6666666666666666,
+            "support": 10.0
+          },
+          "Email": {
+            "precision": 0.5454545454545454,
+            "recall": 0.6,
+            "f1-score": 0.5714285714285714,
+            "support": 10.0
+          },
+          "Hardware": {
+            "precision": 0.75,
+            "recall": 0.3,
+            "f1-score": 0.42857142857142855,
+            "support": 10.0
+          },
+          "Network": {
+            "precision": 0.5454545454545454,
+            "recall": 0.6,
+            "f1-score": 0.5714285714285714,
+            "support": 10.0
+          },
+          "Printing": {
+            "precision": 0.5625,
+            "recall": 0.9,
+            "f1-score": 0.6923076923076923,
+            "support": 10.0
+          },
+          "Security": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 10.0
+          },
+          "Software": {
+            "precision": 0.6,
+            "recall": 0.6,
+            "f1-score": 0.6,
+            "support": 10.0
+          },
+          "VPN": {
+            "precision": 0.9090909090909091,
+            "recall": 1.0,
+            "f1-score": 0.9523809523809523,
+            "support": 10.0
+          },
+          "accuracy": 0.5666666666666667,
+          "macro avg": {
+            "precision": 0.5548120089786757,
+            "recall": 0.5666666666666667,
+            "f1-score": 0.5448707238180922,
+            "support": 90.0
+          },
+          "weighted avg": {
+            "precision": 0.5548120089786756,
+            "recall": 0.5666666666666667,
+            "f1-score": 0.5448707238180923,
+            "support": 90.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            4,
+            0,
+            1,
+            0,
+            1,
+            0,
+            3,
+            1,
+            0
+          ],
+          [
+            0,
+            7,
+            2,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            6,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            3,
+            2,
+            2,
+            0,
+            2,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            0,
+            6,
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            9,
+            0,
+            0,
+            0
+          ],
+          [
+            3,
+            0,
+            0,
+            1,
+            1,
+            4,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            0,
+            1,
+            0,
+            1,
+            6,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            10
+          ]
+        ]
+      },
+      "holdout_by_kind": {
+        "clean": {
+          "n": 72,
+          "accuracy": 0.6111111111111112,
+          "f1_macro": 0.5951921172509409,
+          "classification_report": {
+            "Access": {
+              "precision": 0.375,
+              "recall": 0.375,
+              "f1-score": 0.375,
+              "support": 8.0
+            },
+            "Collaboration": {
+              "precision": 0.7777777777777778,
+              "recall": 0.875,
+              "f1-score": 0.8235294117647058,
+              "support": 8.0
+            },
+            "Email": {
+              "precision": 0.75,
+              "recall": 0.75,
+              "f1-score": 0.75,
+              "support": 8.0
+            },
+            "Hardware": {
+              "precision": 1.0,
+              "recall": 0.375,
+              "f1-score": 0.5454545454545454,
+              "support": 8.0
+            },
+            "Network": {
+              "precision": 0.6666666666666666,
+              "recall": 0.5,
+              "f1-score": 0.5714285714285714,
+              "support": 8.0
+            },
+            "Printing": {
+              "precision": 0.6153846153846154,
+              "recall": 1.0,
+              "f1-score": 0.7619047619047619,
+              "support": 8.0
+            },
+            "Security": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 8.0
+            },
+            "Software": {
+              "precision": 0.5555555555555556,
+              "recall": 0.625,
+              "f1-score": 0.5882352941176471,
+              "support": 8.0
+            },
+            "VPN": {
+              "precision": 0.8888888888888888,
+              "recall": 1.0,
+              "f1-score": 0.9411764705882353,
+              "support": 8.0
+            },
+            "accuracy": 0.6111111111111112,
+            "macro avg": {
+              "precision": 0.6254748338081672,
+              "recall": 0.6111111111111112,
+              "f1-score": 0.5951921172509409,
+              "support": 72.0
+            },
+            "weighted avg": {
+              "precision": 0.6254748338081672,
+              "recall": 0.6111111111111112,
+              "f1-score": 0.5951921172509409,
+              "support": 72.0
+            }
+          },
+          "confusion_matrix": [
+            [
+              3,
+              0,
+              1,
+              0,
+              0,
+              0,
+              3,
+              1,
+              0
+            ],
+            [
+              0,
+              7,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              6,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              3,
+              0,
+              2,
+              0,
+              2,
+              0
+            ],
+            [
+              1,
+              0,
+              1,
+              0,
+              4,
+              0,
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              8,
+              0,
+              0,
+              0
+            ],
+            [
+              3,
+              0,
+              0,
+              0,
+              1,
+              3,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              1,
+              0,
+              1,
+              5,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              8
+            ]
+          ]
+        },
+        "typo": {
+          "n": 18,
+          "accuracy": 0.3888888888888889,
+          "f1_macro": 0.3671957671957672,
+          "classification_report": {
+            "Access": {
+              "precision": 1.0,
+              "recall": 0.5,
+              "f1-score": 0.6666666666666666,
+              "support": 2.0
+            },
+            "Collaboration": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 2.0
+            },
+            "Email": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 2.0
+            },
+            "Hardware": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 2.0
+            },
+            "Network": {
+              "precision": 0.4,
+              "recall": 1.0,
+              "f1-score": 0.5714285714285714,
+              "support": 2.0
+            },
+            "Printing": {
+              "precision": 0.3333333333333333,
+              "recall": 0.5,
+              "f1-score": 0.4,
+              "support": 2.0
+            },
+            "Security": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 2.0
+            },
+            "Software": {
+              "precision": 1.0,
+              "recall": 0.5,
+              "f1-score": 0.6666666666666666,
+              "support": 2.0
+            },
+            "VPN": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1-score": 1.0,
+              "support": 2.0
+            },
+            "accuracy": 0.3888888888888889,
+            "macro avg": {
+              "precision": 0.4148148148148148,
+              "recall": 0.3888888888888889,
+              "f1-score": 0.3671957671957672,
+              "support": 18.0
+            },
+            "weighted avg": {
+              "precision": 0.4148148148148148,
+              "recall": 0.3888888888888889,
+              "f1-score": 0.3671957671957672,
+              "support": 18.0
+            }
+          },
+          "confusion_matrix": [
+            [
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "sensitivity": {
+    "summary": {
+      "accuracy": {
+        "mean": 0.4796936709282649,
+        "std": 0.05344971940615136,
+        "min": 0.3908450704225352,
+        "max": 0.546189376443418
+      },
+      "f1_macro": {
+        "mean": 0.4377073577594376,
+        "std": 0.041811052629219005,
+        "min": 0.35483565644275816,
+        "max": 0.466899217082767
+      }
+    },
+    "std_definition": "population standard deviation (ddof=0), not a confidence interval"
+  },
+  "diagnostics": {
+    "n": 18,
+    "included_in_accuracy_f1": false,
+    "abstention_supported": false,
+    "probabilities": "raw LogisticRegression probabilities, not independently calibrated"
+  },
+  "artifacts": {
+    "scores": "reports/evaluation/scores.csv",
+    "sensitivity": "reports/evaluation/sensitivity.csv",
+    "split_assignments": "reports/evaluation/split_assignments.csv",
+    "holdout_predictions": "reports/evaluation/holdout_predictions.csv",
+    "diagnostics_predictions": "reports/evaluation/diagnostics_predictions.csv",
+    "errors": "reports/evaluation/errors.csv",
+    "model": "models/incident_classifier_grouped.joblib",
+    "metrics": "reports/evaluation/metrics.json"
+  },
+  "grouped_model_sha256": "0e05a8dfe9984fa007b6a51625cdb234aa669a18cea27e307a1cb63055cc1908",
+  "limitations": [
+    "The source corpus is synthetic; a text base is a formal wrapper heuristic, not a semantic ground truth.",
+    "The holdout is assistant-authored with predefined labels, not real incidents or an independent external organization dataset.",
+    "Primary seed and classifier settings were fixed before scoring; no best seed was selected.",
+    "Only eight source text bases per category make grouped scores sensitive to the selected bases.",
+    "Holdout size is small; repeated use for later tuning would invalidate its test-only role.",
+    "Ambiguous and out-of-domain diagnostics have no single gold category and are excluded from accuracy and F1.",
+    "The current prediction API always assigns a category; confidence is uncalibrated and no rejection threshold was tuned.",
+    "The original baseline app model remains separate from the grouped evaluation model."
+  ]
+}

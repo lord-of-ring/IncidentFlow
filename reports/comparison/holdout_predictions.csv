@@ -1,0 +1,91 @@
+case_id,description,category,kind,source,baseline_prediction,selected_prediction
+FINAL001,"My new account works, but the finance folder still says access denied after its owner approved my membership.",Access,clean,assistant_authored_incidentflow_holdout_v2,Access,Access
+FINAL002,"My password expired this morning, and the self-service reset option is unavailable. Please help me reset the credential.",Access,clean,assistant_authored_incidentflow_holdout_v2,Collaboration,Network
+FINAL003,"My account only permits weekday sign-ins, but I have an approved Saturday maintenance shift. Please extend the allowed sign-in hours for this weekend.",Access,clean,assistant_authored_incidentflow_holdout_v2,Access,Access
+FINAL004,My account was locked after I entered an old password several times. Please unlock it so I can sign in.,Access,clean,assistant_authored_incidentflow_holdout_v2,Access,Access
+FINAL005,"I can sign in to the project site, but opening its document library says that I need permission. The library owner has approved read access.",Access,clean,assistant_authored_incidentflow_holdout_v2,Access,Access
+FINAL006,"My temporary account is due to expire tonight, but my contract has been extended. Please update the account end date.",Access,clean,assistant_authored_incidentflow_holdout_v2,Access,Access
+FINAL007,The analytics portal says my role does not allow exporting reports. Please assign the reporting role that my manager approved.,Access,clean,assistant_authored_incidentflow_holdout_v2,Printing,Access
+FINAL008,I forgot the PIN for my company smart card and need the approved PIN reset process to sign in.,Access,clean,assistant_authored_incidentflow_holdout_v2,Access,Access
+FINAL009,Please create an acccount for our new starter and add the approved basic permissions before their first shift.,Access,typo,assistant_authored_incidentflow_holdout_v2,Printing,Access
+FINAL010,I used my last backup code to sign in and cannot generate a new set of MFA recovry codes from my account settings.,Access,typo,assistant_authored_incidentflow_holdout_v2,Access,Access
+FINAL011,"During group calls, other participants see a black rectangle instead of the window I share, although the window is visible on my screen.",Collaboration,clean,assistant_authored_incidentflow_holdout_v2,Collaboration,Collaboration
+FINAL012,"Messages I send in our work chat remain marked as sending, even though I can browse websites normally.",Collaboration,clean,assistant_authored_incidentflow_holdout_v2,Email,Email
+FINAL013,The meeting client plays voices through the speakers after I select my headset. Other audio applications use the headset correctly.,Collaboration,clean,assistant_authored_incidentflow_holdout_v2,Collaboration,Collaboration
+FINAL014,Two editors in the shared planning document can no longer see each other's changes until they reload the page.,Collaboration,clean,assistant_authored_incidentflow_holdout_v2,Software,Printing
+FINAL015,"When I join a video meeting, my camera preview freezes inside the meeting client. The camera test in another application is smooth.",Collaboration,clean,assistant_authored_incidentflow_holdout_v2,Collaboration,Collaboration
+FINAL016,Older posts have disappeared from one team chat channel for everyone in that channel. Please restore its conversation history.,Collaboration,clean,assistant_authored_incidentflow_holdout_v2,Collaboration,Collaboration
+FINAL017,"Our scheduled online meeting opens an empty lobby and never admits any attendees, including the organizer.",Collaboration,clean,assistant_authored_incidentflow_holdout_v2,Printing,Collaboration
+FINAL018,"In a shared spreadsheet editing session, comments appear for collaborators but the live cursor indicators have disappeared.",Collaboration,clean,assistant_authored_incidentflow_holdout_v2,Printing,Collaboration
+FINAL019,"The work chat app keeps duplicating each messsage I post to a group conversation, while direct messages arrive once.",Collaboration,typo,assistant_authored_incidentflow_holdout_v2,Email,Email
+FINAL020,"When I share a presentation in a meeting, attendees only see the first slide even as I advnace through the deck.",Collaboration,typo,assistant_authored_incidentflow_holdout_v2,Collaboration,Collaboration
+FINAL021,"Messages sent to my mailbox yesterday have not appeared, and senders receive a mailbox full notice.",Email,clean,assistant_authored_incidentflow_holdout_v2,Email,Email
+FINAL022,"Outgoing mail stays in the Outbox for hours, but incoming messages arrive normally.",Email,clean,assistant_authored_incidentflow_holdout_v2,Email,Email
+FINAL023,An attachment I received is visible in webmail but is missing from the same message in my desktop mail client.,Email,clean,assistant_authored_incidentflow_holdout_v2,Collaboration,Email
+FINAL024,"My mailbox applies a thirty-day retention rule to the Archive folder, but that folder should keep messages for a year. Please correct the mail retention setting.",Email,clean,assistant_authored_incidentflow_holdout_v2,Access,Email
+FINAL025,"My phone stopped syncing the mail folders I moved on the desktop, so it still shows the old folder layout.",Email,clean,assistant_authored_incidentflow_holdout_v2,Collaboration,Access
+FINAL026,A reply to an email thread arrived two days after the sender sent it. Please investigate the mail delivery delay.,Email,clean,assistant_authored_incidentflow_holdout_v2,Access,Email
+FINAL027,Each message I delete from the shared support mailbox reappears after the mail client refreshes.,Email,clean,assistant_authored_incidentflow_holdout_v2,Collaboration,Email
+FINAL028,The mail client downloads the same newsletter several times and shows duplicate copies in my Inbox.,Email,clean,assistant_authored_incidentflow_holdout_v2,VPN,VPN
+FINAL029,"Mail addressed to the project mailbox is bouncing with recipient not found, even though that mailbox was working yesterdy.",Email,typo,assistant_authored_incidentflow_holdout_v2,Email,Email
+FINAL030,"The desktop mail client reports attachment download faild for every attached PDF, while those attachments download from webmail.",Email,typo,assistant_authored_incidentflow_holdout_v2,Collaboration,Email
+FINAL031,"My laptop shuts off the instant its charger is unplugged, even when the battery indicator shows eighty percent.",Hardware,clean,assistant_authored_incidentflow_holdout_v2,Network,Hardware
+FINAL032,Several keys on the keyboard are physically stuck and do not spring back after being pressed.,Hardware,clean,assistant_authored_incidentflow_holdout_v2,Hardware,Hardware
+FINAL033,The monitor has a spreading dark patch under the glass that remains visible even on its built-in test screen.,Hardware,clean,assistant_authored_incidentflow_holdout_v2,Collaboration,Hardware
+FINAL034,"The desktop power button no longer clicks into place, and the machine does not start when I press it.",Hardware,clean,assistant_authored_incidentflow_holdout_v2,Collaboration,Hardware
+FINAL035,"A laptop hinge has cracked, and opening the lid pulls the display frame apart.",Hardware,clean,assistant_authored_incidentflow_holdout_v2,Hardware,Hardware
+FINAL036,The external drive makes repeated clicking noises and disappears even when its connector is held still.,Hardware,clean,assistant_authored_incidentflow_holdout_v2,Hardware,Hardware
+FINAL037,The mouse scroll wheel has detached from its axle and rattles inside the casing.,Hardware,clean,assistant_authored_incidentflow_holdout_v2,Software,Collaboration
+FINAL038,The docking station smells burnt and its power indicator remains off with a known working adapter.,Hardware,clean,assistant_authored_incidentflow_holdout_v2,Hardware,Hardware
+FINAL039,"The laptop cooling fan is making a grinding noice, and I can see a broken blade through the vent.",Hardware,typo,assistant_authored_incidentflow_holdout_v2,Email,Hardware
+FINAL040,"One pin inside the USB socket is bent, so the cable cannot be insertted fully.",Hardware,typo,assistant_authored_incidentflow_holdout_v2,Email,Network
+FINAL041,All devices connected to the office guest Wi-Fi can reach the router but cannot load any public website.,Network,clean,assistant_authored_incidentflow_holdout_v2,Network,Network
+FINAL042,The wired network jack at my desk gives my laptop a self-assigned address. The same laptop gets a valid address at another desk.,Network,clean,assistant_authored_incidentflow_holdout_v2,Network,Network
+FINAL043,"Several office computers can reach websites by IP address, but website names fail to resolve.",Network,clean,assistant_authored_incidentflow_holdout_v2,VPN,Network
+FINAL044,"The office wireless signal disappears in the small meeting room, and every device there loses its connection.",Network,clean,assistant_authored_incidentflow_holdout_v2,Collaboration,Collaboration
+FINAL045,Two desktops show a duplicate IP address warning whenever they are connected to the same office LAN.,Network,clean,assistant_authored_incidentflow_holdout_v2,Network,Network
+FINAL046,"The network switch serving the second floor has no link lights, and every wired desk on that floor is offline.",Network,clean,assistant_authored_incidentflow_holdout_v2,Network,Network
+FINAL047,Internet access across the office drops for about a minute every afternoon. Both wired and wireless devices lose external connectivity.,Network,clean,assistant_authored_incidentflow_holdout_v2,Network,Network
+FINAL048,"Our office laptops connect to the wireless network without receiving a default gateway, so local servers work but Internet access does not.",Network,clean,assistant_authored_incidentflow_holdout_v2,VPN,Network
+FINAL049,"The Ethernet link stays up, but transfers between two office LAN computers stall with heavy packet losss.",Network,typo,assistant_authored_incidentflow_holdout_v2,Network,Network
+FINAL050,Every device on the staff Wi-Fi is asked to reconnect repeatedly. The access point log shows frequent disconnetions.,Network,typo,assistant_authored_incidentflow_holdout_v2,Network,Network
+FINAL051,The office printer feeds two sheets at once and jams before the document reaches the output tray.,Printing,clean,assistant_authored_incidentflow_holdout_v2,Printing,Printing
+FINAL052,"A print job is stuck at the front of the shared queue, preventing everyone else's documents from printing.",Printing,clean,assistant_authored_incidentflow_holdout_v2,Printing,Printing
+FINAL053,"The multifunction printer scans each page with a vertical black stripe, while its printed test pages look normal.",Printing,clean,assistant_authored_incidentflow_holdout_v2,Printing,Printing
+FINAL054,Copies from the copier are almost blank even after selecting a darker copy setting.,Printing,clean,assistant_authored_incidentflow_holdout_v2,Network,Collaboration
+FINAL055,"Documents sent to the label printer remain pending, although the printer's own test label prints correctly.",Printing,clean,assistant_authored_incidentflow_holdout_v2,Printing,Printing
+FINAL056,The printer reports that its toner cartridge is missing immediately after a new cartridge is inserted.,Printing,clean,assistant_authored_incidentflow_holdout_v2,Software,Printing
+FINAL057,"The printer's finisher leaves every packet unstapled even when stapling is selected, and its staple cartridge is full.",Printing,clean,assistant_authored_incidentflow_holdout_v2,Printing,Printing
+FINAL058,The document feeder on the multifunction printer stops after scanning the first page of a stack.,Printing,clean,assistant_authored_incidentflow_holdout_v2,Printing,Printing
+FINAL059,The reception printer produces a loud clunk and pulls the paper in crookd before reporting a jam.,Printing,typo,assistant_authored_incidentflow_holdout_v2,Printing,Printing
+FINAL060,"The copier keeps adding a blank page betwen every copied sheet, even for a single-sided original.",Printing,typo,assistant_authored_incidentflow_holdout_v2,Security,Collaboration
+FINAL061,"A remote-control session started on my workstation without my consent, and someone moved the pointer and opened files while I watched.",Security,clean,assistant_authored_incidentflow_holdout_v2,Network,Security
+FINAL062,"The antivirus has isolated a file as a trojan, and the alert returns after every restart.",Security,clean,assistant_authored_incidentflow_holdout_v2,Security,Security
+FINAL063,"Files on my desktop suddenly have unfamiliar extensions, and a note demands payment to recover them.",Security,clean,assistant_authored_incidentflow_holdout_v2,Network,Collaboration
+FINAL064,My account activity shows a successful sign-in from a device I do not recognize while I was asleep.,Security,clean,assistant_authored_incidentflow_holdout_v2,Access,Security
+FINAL065,A browser extension appeared without my approval and redirects searches to an unfamiliar advertising page.,Security,clean,assistant_authored_incidentflow_holdout_v2,Security,Security
+FINAL066,A pop-up pretending to be a system warning asks me to call a number and pay for a security repair.,Security,clean,assistant_authored_incidentflow_holdout_v2,Access,Access
+FINAL067,"Several colleagues received messages from my work chat account that I never wrote, each containing the same suspicious link.",Security,clean,assistant_authored_incidentflow_holdout_v2,Security,Security
+FINAL068,"The endpoint protection service was disabled without my action, and it reports that tamper protection was changed.",Security,clean,assistant_authored_incidentflow_holdout_v2,Access,Security
+FINAL069,"I opened an unexpected invoice attachment, and now the security tool reports a malicous script trying to run.",Security,typo,assistant_authored_incidentflow_holdout_v2,Security,Security
+FINAL070,An unrecognized application is requesting my saved browser passwords. The antivirus marks its process as suspicous.,Security,typo,assistant_authored_incidentflow_holdout_v2,Software,Security
+FINAL071,"The spreadsheet application crashes every time I choose Save As, including when I start with a blank local workbook.",Software,clean,assistant_authored_incidentflow_holdout_v2,Software,Software
+FINAL072,The installer for the diagram editor stops with error code 1603 before copying any files.,Software,clean,assistant_authored_incidentflow_holdout_v2,Access,Software
+FINAL073,My licensed desktop publishing application has switched to trial mode even though our subscription is current.,Software,clean,assistant_authored_incidentflow_holdout_v2,Software,Software
+FINAL074,The database client opens normally but closes when I expand a table in any local test database.,Software,clean,assistant_authored_incidentflow_holdout_v2,Software,Software
+FINAL075,"After an update, the photo editor shows a blank canvas for every image, while the same files open correctly in another image viewer.",Software,clean,assistant_authored_incidentflow_holdout_v2,Access,Hardware
+FINAL076,The code editor no longer starts. It immediately displays an error about a missing runtime library.,Software,clean,assistant_authored_incidentflow_holdout_v2,Software,Software
+FINAL077,"The archive utility reports that its application configuration is corrupt and refuses to open, even without selecting an archive.",Software,clean,assistant_authored_incidentflow_holdout_v2,Software,Software
+FINAL078,"The invoicing application's CSV export drops the decimal separator from every amount, although the totals display correctly inside the application.",Software,clean,assistant_authored_incidentflow_holdout_v2,Software,Software
+FINAL079,"The PDF annotation program freezes whenever I select the highlighter tool, even in a new documment.",Software,typo,assistant_authored_incidentflow_holdout_v2,Software,Software
+FINAL080,The presentation editor says its licnese key is invalid after reinstalling. I need help reactivating that application.,Software,typo,assistant_authored_incidentflow_holdout_v2,Software,Software
+FINAL081,The corporate VPN gateway rejects my client with no mutually supported encryption cipher after the VPN encryption profile was updated.,VPN,clean,assistant_authored_incidentflow_holdout_v2,VPN,VPN
+FINAL082,"The remote access tunnel connects, but the route to the internal development subnet is missing from the VPN route table.",VPN,clean,assistant_authored_incidentflow_holdout_v2,VPN,VPN
+FINAL083,"After the VPN client update, its virtual network adapter is absent and the client cannot create a tunnel.",VPN,clean,assistant_authored_incidentflow_holdout_v2,VPN,VPN
+FINAL084,"The VPN connection disconnects exactly ten minutes after connecting, even while I am actively using an internal server.",VPN,clean,assistant_authored_incidentflow_holdout_v2,VPN,VPN
+FINAL085,"The VPN client says it cannot reach its configured gateway, although general Internet access on this connection works.",VPN,clean,assistant_authored_incidentflow_holdout_v2,VPN,VPN
+FINAL086,"When I disconnect the corporate VPN, the client's private routes remain installed and block normal traffic until I restart it.",VPN,clean,assistant_authored_incidentflow_holdout_v2,VPN,VPN
+FINAL087,The remote access client reports that its VPN tunnel driver failed to load after a restart.,VPN,clean,assistant_authored_incidentflow_holdout_v2,VPN,VPN
+FINAL088,"The VPN tunnel comes up, but no traffic passes through its virtual adapter. The sent packet counter stays at zero.",VPN,clean,assistant_authored_incidentflow_holdout_v2,VPN,VPN
+FINAL089,"Our VPN gateway says its tunnel address pool is exhuasted. New remote sessions fail, while users already connected can keep working.",VPN,typo,assistant_authored_incidentflow_holdout_v2,VPN,VPN
+FINAL090,"I changed my home router, and the VPN client now reports an IPsec handshke failure before the tunnel is created.",VPN,typo,assistant_authored_incidentflow_holdout_v2,VPN,VPN
